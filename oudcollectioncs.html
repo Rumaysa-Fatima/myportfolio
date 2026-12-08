@@ -5,282 +5,31 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Oud Collection Redesign</title>
     <link rel="icon" href="RumyLogo.png" type="image/png">
-    <link href='https://fonts.googleapis.com/css?family=Labrada' rel='stylesheet'>
-    <link href='https://fonts.googleapis.com/css?family=Lato' rel='stylesheet'>
+    <link rel="stylesheet" href="portfolio.css">
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Lato', sans-serif;
-            background-color: #000;
-            color: #f5f5f5;
-            padding: 40px 20px;
-            line-height: 1.7;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            cursor: none;
-        }
-
-        /* Custom cursor */
-        .cursor {
-          position: fixed;
-          width: 20px;
-          height: 20px;
-          border: 1.5px solid #B09B9B;
-          border-radius: 50%;
-          pointer-events: none;
-          z-index: 9999;
-          transition: transform 0.15s ease;
-          mix-blend-mode: difference;
-        }
-
-        .cursor-dot {
-          position: fixed;
-          width: 7px;
-          height: 7px;
-          background-color: #B09B9B;
-          border-radius: 50%;
-          pointer-events: none;
-          z-index: 9999;
-          transition: transform 0.1s ease;
-        }
-
-        /* Cursor trail particles */
-        .trail-particle {
-          position: fixed;
-          pointer-events: none;
-          border-radius: 50%;
-          z-index: 9998;
-          animation: fadeOut 0.8s ease-out forwards;
-        }
-
-        @keyframes fadeOut {
-          0% {
-            opacity: 0.7;
-            transform: scale(1);
-          }
-          100% {
-            opacity: 0;
-            transform: scale(0.3);
-          }
-        }
-
-        a {
-            text-decoration: none;
-            color: inherit;
-        }
-
-        /* Scroll progress indicator */
-        .scroll-progress {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 0%;
-            height: 3px;
-            background: linear-gradient(90deg, #A78989, #633B48);
-            z-index: 1000;
-            transition: width 0.1s ease;
-        }
-
-        /* Navbar */
-        .navbar {
-            margin-top: 20px;
-            margin-bottom: 20px;
-            position: fixed;
-            top: 0;
-            z-index: 999;
-            line-height: 1;
-        }
-
-        .nav-links {
-            list-style: none;
-            display: flex;
-            gap: 10px;
-            padding: 10px 20px;
-            background: rgba(176, 176, 176, 0.39);
-            border-radius: 100px;
-            backdrop-filter: blur(40px);
-        }
-
-        .nav-links a {
-            text-decoration: none;
-            color: #f5f5f5;
-            padding: 6px 14px;
-            border-radius: 90px;
-            font-size: 14px;
-            transition: 0.3s ease;
-        }
-
-        .nav-links a:hover,
-        .nav-links a.active {
-            background: rgba(196, 156, 169, 0.6);
-        }
-
-         /* Back Button */
-        .back-button-container {
-            width: 100%;
-            max-width: 800px;
-            margin: 80px auto 20px;
-            padding: 0 20px;
-        }
-
-        .back-button {
-            display: inline-flex;
-            align-items: center;
-            color: #999;
-            font-size: 0.9rem;
-            transition: color 0.3s, transform 0.3s;
-        }
-
-        .back-button:hover {
-            color: #A78989;
-            transform: translateX(-5px);
-        }
-
-        /* Main Title */
-        h1 {
-            font-family: 'Labrada', serif;
-            font-size: 2.8rem;
-            font-weight: 300;
-            margin: 80px 0 20px;
-            text-align: center;
-            line-height: 1.2;
-        }
-
-        .subtitle {
-            font-size: 1.1rem;
-            color: #A78989;
-            text-align: center;
-            margin-bottom: 15px;
-            font-weight: 400;
-            max-width: 700px;
-            margin-left: auto;
-            margin-right: auto;
-        }
+        /* Oud page — page-unique components only (tokens from portfolio.css) */
 
         .behance-link {
             display: inline-block;
-            color: #999;
+            color: var(--accent);
             font-size: 0.9rem;
+            text-decoration: underline;
+            text-underline-offset: 3px;
             margin-bottom: 10px;
-            transition: color 0.3s;
+            transition: color 0.3s ease;
         }
 
         .behance-link:hover {
-            color: #A78989;
-        }
-     
-
-        /* Container */
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 0 20px;
+            color: var(--ink);
         }
 
-        section {
-            margin: 80px auto;
-        }
-
-        /* Section Label */
-        .section-label {
-            text-transform: uppercase;
-            font-size: 0.75rem;
-            color: #A78989;
-            letter-spacing: 1.5px;
-            margin-bottom: 15px;
-            font-weight: 500;
-            text-align: center;
-        }
-
-        /* Horizontal Rule */
-        .section-break {
-            width: 80%;
-            height: 1px;
-            background: rgba(255, 255, 255, 0.1);
-            margin: 60px auto;
-            border-radius: 1px;
-        }
-
-        /* Section Heading */
-        h2 {
-            font-family: 'Labrada', serif;
-            font-size: 2rem;
-            font-weight: 300;
-            margin-bottom: 30px;
-            color: #f5f5f5;
-            text-align: center;
-        }
-
-        h3 {
-            font-family: 'Labrada', serif;
-            font-size: 1.4rem;
-            font-weight: 300;
-            color: #f5f5f5;
-            margin: 50px 0 20px 0;
-            text-align: center;
-        }
-
-        h4 {
-            font-size: 1.05rem;
-            font-weight: 600;
-            color: #f5f5f5;
-            margin-bottom: 10px;
-        }
-
-        p {
-            color: #ccc;
-            margin-bottom: 20px;
-            font-size: 1rem;
-            line-height: 1.8;
-        }
-
-        /* Animations */
-        .fade-in {
-            opacity: 0;
-            transform: translateY(20px);
-            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
-        }
-
-        .fade-in.visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        .slide-in {
-            opacity: 0;
-            transform: translateX(-30px);
-            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
-        }
-
-        .slide-in.visible {
-            opacity: 1;
-            transform: translateX(0);
-        }
-
-        .stagger-item {
-            opacity: 0;
-            transform: translateY(15px);
-            transition: opacity 0.5s ease-out, transform 0.5s ease-out;
-        }
-
-        .stagger-item.visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        /* Image */
+        /* Uncaptioned feature image */
         .project-image {
             max-width: 80%;
-            margin: 40px 0;
-            border-radius: 12px;
+            margin: var(--space-40) 0;
+            border-radius: var(--radius-sm);
             overflow: hidden;
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+            border: 1px solid var(--line-subtle);
         }
 
         .project-image img {
@@ -289,131 +38,38 @@
             display: block;
         }
 
-        /* Stats */
-        .stats-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 20px;
-            margin: 40px 0;
-        }
-
-        .stat {
-            text-align: center;
-            padding: 30px 20px;
-            background: rgba(255, 255, 255, 0.03);
-            border-radius: 8px;
-            border: 1px solid rgba(255, 255, 255, 0.05);
-        }
-
-        .stat-number {
-            font-size: 2.5rem;
-            font-weight: 300;
-            font-family: 'Labrada', serif;
-            color: #A78989;
-            display: block;
-            margin-bottom: 8px;
-        }
-
-        .stat-label {
-            font-size: 0.85rem;
-            color: #999;
-        }
-
-        /* Problem Cards */
-        .problem-grid {
+        /* Two figures side by side (wireframes, before/after) */
+        .figure-grid {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
-            gap: 25px;
-            margin: 40px 0;
+            gap: var(--space-30);
+            margin: var(--space-40) 0;
         }
 
-        .problem-card {
-            padding: 30px;
-            background: rgba(255, 255, 255, 0.03);
-            border-radius: 8px;
-            border: 1px solid rgba(255, 255, 255, 0.05);
-        }
-
-        .problem-card h4 {
-            color: #A78989;
-            margin-bottom: 12px;
-        }
-
-        .problem-card p {
-            color: #999;
-            font-size: 0.95rem;
+        .figure-grid .figure {
             margin: 0;
-            line-height: 1.7;
         }
 
-        /* Wireframe Grid */
-        .wireframe-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 30px;
-            margin: 40px 0;
+        .comparison-item .tag {
+            margin: 0 0 var(--space-8);
         }
 
-        .wireframe-item {
-            text-align: center;
+        /* Skills as tags */
+        .tag-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: var(--space-8);
+            margin: var(--space-30) 0;
         }
 
-        .wireframe-item img {
-            width: 100%;
-            border-radius: 12px;
-            border: 1px solid rgba(255, 255, 255, 0.05);
+        .tag-list .tag {
+            margin-top: 0;
         }
 
-        .image-caption {
-            margin-top: 12px;
-            font-size: 0.85rem;
-            color: #666;
-            font-style: italic;
-        }
-
-        /* Comparison Grid */
-        .comparison-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 30px;
-            margin: 50px 0;
-        }
-
-        .comparison-item {
-            position: relative;
-        }
-
-        .comparison-label {
-            position: absolute;
-            top: 15px;
-            left: 15px;
-            background: rgba(0, 0, 0, 0.8);
-            color: white;
-            padding: 6px 16px;
-            border-radius: 50px;
-            font-size: 0.85rem;
-            font-weight: 600;
-            backdrop-filter: blur(10px);
-            z-index: 10;
-        }
-
-        .before-label {
-            background: rgba(217, 98, 98, 0.9);
-        }
-
-        .after-label {
-            background: rgba(134, 176, 144, 0.9);
-        }
-
-        .comparison-item img {
-            width: 100%;
-            border-radius: 12px;
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
-        }
-
-        /* Infinite Scroll Showcase */
+        /* Infinite scroll showcase (decorative loop) */
         .infinite-showcase {
-            margin: 60px 0;
+            margin: var(--space-60) 0;
             position: relative;
             width: 100%;
         }
@@ -421,7 +77,7 @@
         .infinite-showcase-container {
             overflow: hidden;
             position: relative;
-            border-radius: 16px;
+            border-radius: var(--radius-sm);
         }
 
         .infinite-showcase-container::before,
@@ -437,300 +93,69 @@
 
         .infinite-showcase-container::before {
             left: 0;
-            background: linear-gradient(90deg, 
-                #000 0%, 
-                rgba(0, 0, 0, 0.7) 40%, 
-                transparent 100%);
+            background: linear-gradient(90deg, var(--bg) 0%, transparent 100%);
         }
 
         .infinite-showcase-container::after {
             right: 0;
-            background: linear-gradient(-90deg, 
-                #000 0%, 
-                rgba(0, 0, 0, 0.7) 40%, 
-                transparent 100%);
+            background: linear-gradient(-90deg, var(--bg) 0%, transparent 100%);
         }
 
         .showcase-track {
             display: flex;
-            animation: scroll-horizontal 120s linear infinite;
-            gap: 30px;
+            gap: var(--space-30);
             width: max-content;
+            animation: scroll-horizontal 120s linear infinite;
         }
 
         .showcase-track:hover {
             animation-play-state: paused;
         }
 
+        .mobile-showcase .showcase-track {
+            animation-duration: 140s;
+        }
+
         .desktop-showcase-item {
             flex-shrink: 0;
             width: 450px;
-            position: relative;
-            border-radius: 12px;
+            border-radius: var(--radius-sm);
             overflow: hidden;
-            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
-            transition: transform 0.3s ease;
-        }
-
-        .desktop-showcase-item:hover {
-            transform: scale(1.05);
-        }
-
-        .desktop-showcase-item img {
-            width: 100%;
-            height: auto;
-            display: block;
-        }
-
-        .desktop-showcase-label {
-            position: absolute;
-            bottom: 20px;
-            left: 20px;
-            background: rgba(0, 0, 0, 0.8);
-            color: white;
-            padding: 8px 16px;
-            border-radius: 50px;
-            font-size: 0.85rem;
-            font-weight: 500;
-            backdrop-filter: blur(10px);
+            border: 1px solid var(--line-subtle);
         }
 
         .mobile-showcase-item {
             flex-shrink: 0;
             width: 220px;
-            position: relative;
-            transition: transform 0.3s ease;
         }
 
-        .mobile-showcase-item:hover {
-            transform: scale(1.05);
-        }
-
+        .desktop-showcase-item img,
         .mobile-showcase-item img {
             width: 100%;
             height: auto;
             display: block;
-            border-radius: 20px;
-            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
         }
 
-        .mobile-showcase-label {
-            position: absolute;
-            bottom: 20px;
-            left: 50%;
-            transform: translateX(-50%);
-            background: rgba(0, 0, 0, 0.8);
-            color: white;
-            padding: 6px 14px;
-            border-radius: 50px;
-            font-size: 0.75rem;
-            font-weight: 500;
-            backdrop-filter: blur(10px);
-        }
-
-        .mobile-showcase .showcase-track {
-            animation: scroll-horizontal 140s linear infinite;
+        .mobile-showcase-item img {
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--line-subtle);
         }
 
         @keyframes scroll-horizontal {
-            0% {
-                transform: translateX(0);
-            }
-            100% {
-                transform: translateX(-50%);
-            }
+            from { transform: translateX(0); }
+            to { transform: translateX(-50%); }
         }
 
-        /* Impact Grid */
-        .impact-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 25px;
-            margin: 40px 0;
+        /* Reduced motion: stop the loop, let people scroll it, drop the loop copies */
+        @media (prefers-reduced-motion: reduce) {
+            .showcase-track { animation: none; }
+            .infinite-showcase-container { overflow-x: auto; }
+            .showcase-track [aria-hidden="true"] { display: none; }
         }
 
-        .impact-item {
-            background: rgba(255, 255, 255, 0.03);
-            padding: 30px;
-            border-radius: 8px;
-            border: 1px solid rgba(255, 255, 255, 0.05);
-            text-align: center;
-            transition: transform 0.3s ease;
-        }
-
-        .impact-item:hover {
-            transform: translateY(-4px);
-        }
-
-        .impact-icon {
-            font-size: 2rem;
-            margin-bottom: 16px;
-        }
-
-        .impact-item h4 {
-            color: #A78989;
-            margin-bottom: 12px;
-            font-size: 1.05rem;
-        }
-
-        .impact-item p {
-            color: #999;
-            font-size: 0.95rem;
-            margin: 0;
-            line-height: 1.7;
-        }
-
-        /* Reflection Grid */
-        .reflection-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 30px;
-            margin: 40px 0;
-        }
-
-        .reflection-section {
-            background: rgba(255, 255, 255, 0.03);
-            padding: 30px;
-            border-radius: 8px;
-            border-left: 3px solid #A78989;
-        }
-
-        .reflection-section h4 {
-            font-family: 'Labrada', serif;
-            font-size: 1.3rem;
-            font-weight: 300;
-            margin-bottom: 20px;
-            color: #A78989;
-        }
-
-        .reflection-section ul {
-            list-style: none;
-            padding: 0;
-        }
-
-        .reflection-section li {
-            margin-bottom: 16px;
-            padding-left: 20px;
-            position: relative;
-            color: #ccc;
-            line-height: 1.7;
-            font-size: 0.95rem;
-        }
-
-        .reflection-section li::before {
-            content: "—";
-            position: absolute;
-            left: 0;
-            color: #A78989;
-            font-weight: 300;
-        }
-
-        /* Skills Grid */
-        .skills-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 16px;
-            margin: 30px 0;
-        }
-
-        .skill-item {
-            background: rgba(167, 137, 137, 0.1);
-            padding: 16px 20px;
-            border-radius: 50px;
-            text-align: center;
-            font-size: 0.9rem;
-            color: #ccc;
-            border: 1px solid rgba(167, 137, 137, 0.2);
-        }
-
-        /* Footer */
-        footer {
-            margin-top: 100px;
-            padding: 50px 20px;
-            text-align: center;
-            border-top: 1px solid rgba(255, 255, 255, 0.1);
-        }
-
-        footer p {
-            color: #666;
-            font-size: 0.85rem;
-        }
-
-        /* Next Case Study */
-        .next-case-study {
-            max-width: 800px;
-            margin: 80px auto 0;
-            padding: 50px 40px;
-            background: #262123;
-            border-radius: 12px;
-            border: 1px solid rgba(255, 255, 255, 0.05);
-            text-align: center;
-            transition: transform 0.3s ease, border-color 0.3s ease;
-        }
-
-        .next-case-study:hover {
-            transform: translateY(-5px);
-            border-color: rgba(167, 137, 137, 0.3);
-        }
-
-        .next-label {
-            font-size: 0.75rem;
-            text-transform: uppercase;
-            letter-spacing: 1.5px;
-            color: #A78989;
-            margin-bottom: 15px;
-        }
-
-        .next-title {
-            font-family: 'Labrada', serif;
-            font-size: 1.8rem;
-            font-weight: 300;
-            color: #f5f5f5;
-            margin-bottom: 10px;
-        }
-
-        .next-description {
-            color: #999;
-            font-size: 0.95rem;
-            margin-bottom: 25px;
-        }
-
-        .next-arrow {
-            color: #A78989;
-            font-size: 1.2rem;
-        }
-
-        /* Responsive */
         @media (max-width: 768px) {
-            h1 {
-                font-size: 2rem;
-                margin: 60px 0 15px;
-            }
-
-            .subtitle {
-                font-size: 1rem;
-            }
-
-            h2 {
-                font-size: 1.6rem;
-            }
-
-            h3 {
-                font-size: 1.2rem;
-            }
-
-            .stats-grid,
-            .problem-grid,
-            .wireframe-grid,
-            .comparison-grid,
-            .impact-grid,
-            .reflection-grid,
-            .skills-grid {
+            .figure-grid {
                 grid-template-columns: 1fr;
-            }
-
-            section {
-                margin: 60px auto;
             }
 
             .desktop-showcase-item {
@@ -744,32 +169,50 @@
     </style>
 </head>
 <body>
-    <!-- Custom cursor elements -->
-  <div class="cursor"></div>
-  <div class="cursor-dot"></div>
-  
-    <!-- Scroll progress bar -->
-    <div class="scroll-progress" id="scrollProgress"></div>
-    
+    <div class="scroll-progress"></div>
+
     <nav class="navbar">
         <ul class="nav-links">
             <li><a href="index.html">Home</a></li>
             <li><a href="allproj.html" class="active">Projects</a></li>
             <li><a href="bio.html">Bio</a></li>
-            <li><a href="https://drive.google.com/file/d/1zK-V6wiQ66ybcEyTerjuPo0Z_oLqxKnx/view?usp=sharing" target="_blank">CV</a></li>
+            <li><a href="https://drive.google.com/file/d/1zK-V6wiQ66ybcEyTerjuPo0Z_oLqxKnx/view?usp=sharing" target="_blank" rel="noopener">CV</a></li>
         </ul>
     </nav>
 
-    <h1 class="fade-in">Oud Collection Redesign</h1>
-    <p class="subtitle fade-in">Transforming a fragrance website into a luxury digital experience</p>
-    <a href="https://www.behance.net/gallery/225603421/Redesign-of-Oud-Collection-Website" class="behance-link" target="_blank">View on Behance →</a>
+    <div class="back-button-container"><a href="allproj.html" class="back-button">← Back to Projects</a></div>
 
-    <div class="project-image fade-in">
-        <img src="case study img1.png" alt="Oud Collection Redesign">
+    <h1 data-reveal>Oud Collection Redesign</h1>
+    <p class="subtitle" data-reveal>Transforming a fragrance website into a luxury digital experience</p>
+    <a href="https://www.behance.net/gallery/225603421/Redesign-of-Oud-Collection-Website" class="behance-link" target="_blank" rel="noopener" data-reveal>View on Behance →</a>
+
+    <div class="container">
+        <div class="meta-grid">
+            <div class="meta-item" data-reveal>
+                <span class="meta-label">Role</span>
+                <span class="meta-value">TODO</span>
+            </div>
+            <div class="meta-item" data-reveal>
+                <span class="meta-label">Team</span>
+                <span class="meta-value">TODO</span>
+            </div>
+            <div class="meta-item" data-reveal>
+                <span class="meta-label">My Focus</span>
+                <span class="meta-value">Homepage and product page information architecture</span>
+            </div>
+            <div class="meta-item" data-reveal>
+                <span class="meta-label">Tools</span>
+                <span class="meta-value">TODO</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="project-image" data-reveal>
+        <img src="case study img1.png" alt="Redesigned Oud Collection mobile screens in a dark, gold-accented style: home, product, cart and payment success">
     </div>
 
     <div class="container">
-        <section class="fade-in">
+        <section>
             <p class="section-label">Context</p>
             <h2>The Challenge</h2>
             <p>A luxury fragrance brand's website failed to match its premium products. Inconsistent design, cluttered layouts, and poor navigation undermined trust and usability. The goal: create a digital experience worthy of the brand's exclusivity.</p>
@@ -777,187 +220,205 @@
 
         <div class="section-break"></div>
 
-        <section class="fade-in">
+        <section>
             <p class="section-label">Problems</p>
             <h2>What Wasn't Working</h2>
-            
+
             <div class="project-image">
-                <img src="problem 3d gif.gif" alt="Problems in original site">
+                <img loading="lazy" src="problem 3d gif.gif" alt="Animated walkthrough of the original site, annotating usability problems such as a checkout button hidden until hover">
             </div>
 
-            <div class="problem-grid">
-                <div class="problem-card stagger-item">
+            <div class="card-grid">
+                <div class="card">
                     <h4>Inconsistent Visual Identity</h4>
                     <p>Typography and colors were disjointed, failing to build user trust or convey luxury</p>
                 </div>
-                <div class="problem-card stagger-item">
+                <div class="card">
                     <h4>Poor Navigation</h4>
                     <p>Oversized menus disrupted flow and overwhelmed users trying to browse products</p>
                 </div>
-                <div class="problem-card stagger-item">
+                <div class="card">
                     <h4>Cluttered Layouts</h4>
                     <p>Information was scattered with weak hierarchy, making content difficult to process</p>
                 </div>
-                <div class="problem-card stagger-item">
+                <div class="card">
                     <h4>Misaligned Brand</h4>
                     <p>Despite claiming luxury status, the site failed to visually convey exclusivity</p>
                 </div>
             </div>
 
-            <p class="slide-in">The target audience is middle to high-income fragrance enthusiasts and expect refined digital experiences that match product quality.</p>
+            <p>The target audience is middle to high-income fragrance enthusiasts and expect refined digital experiences that match product quality.</p>
         </section>
 
         <div class="section-break"></div>
 
-        <section class="fade-in">
+        <section>
             <p class="section-label">Solution</p>
             <h2>The Transformation</h2>
-            
-            <div class="stats-grid">
-                <div class="stat stagger-item">
+
+            <div class="stats-grid three">
+                <div class="stat">
                     <span class="stat-number">100%</span>
                     <span class="stat-label">Brand Consistency</span>
                 </div>
-                <div class="stat stagger-item">
+                <div class="stat">
                     <span class="stat-number">4</span>
                     <span class="stat-label">UX Problems Solved</span>
                 </div>
-                <div class="stat stagger-item">
+                <div class="stat">
                     <span class="stat-number">1</span>
                     <span class="stat-label">Cohesive System</span>
                 </div>
             </div>
 
-            <p class="slide-in">A complete redesign focused on luxury aesthetics, intuitive navigation, and conversion optimization.</p>
+            <p>A complete redesign focused on luxury aesthetics, intuitive navigation, and conversion optimization.</p>
         </section>
 
         <div class="section-break"></div>
 
-        <section class="fade-in">
+        <section>
             <p class="section-label">Process</p>
             <h2>Design Approach</h2>
 
-            <h3 class="slide-in">Wireframe Exploration</h3>
-            <p class="slide-in">I explored 4 different layout directions through hand-drawn wireframes, focusing on homepage and product page information architecture.</p>
-            
-            <div class="wireframe-grid">
-                <div class="wireframe-item stagger-item">
-                    <img src="Screenshot 2025-04-23 212723.png" alt="Initial wireframes">
-                    <p class="image-caption">Initial layout explorations</p>
-                </div>
-                <div class="wireframe-item stagger-item">
-                    <img src="wireframe-1.jpg.png" alt="User flow">
-                    <p class="image-caption">User flow iterations</p>
-                </div>
-            </div>
-<!--
-            <h3 class="slide-in">Design System</h3>
-            <p class="slide-in">I established a cohesive system with a dark, sophisticated palette and refined typography hierarchy.</p>
-            
-            <div class="project-image fade-in">
-                <img src="design-system.jpg" alt="Design system">
-                <p class="image-caption">Color palette, typography, and component system</p>
+            <h3>Wireframe Exploration</h3>
+            <p>I explored 4 different layout directions through hand-drawn wireframes, focusing on homepage and product page information architecture.</p>
+
+            <div class="figure-grid" data-reveal-group>
+                <figure class="figure">
+                    <img loading="lazy" src="Screenshot 2025-04-23 212723.png" alt="Pencil sketches of 11 mobile layouts exploring home, product and cart screens">
+                    <figcaption>Initial layout explorations</figcaption>
+                </figure>
+                <figure class="figure">
+                    <img loading="lazy" src="wireframe-1.jpg.png" alt="Sketched user flow: home, search results, product, cart, payment and delivery, then purchase confirmation">
+                    <figcaption>User flow iterations</figcaption>
+                </figure>
             </div>
         </section>
+<!--
+            <h3>Design System</h3>
+            <p>I established a cohesive system with a dark, sophisticated palette and refined typography hierarchy.</p>
+
+            <div class="project-image">
+                <img loading="lazy" src="design-system.jpg" alt="Design system">
+                <p class="image-caption">Color palette, typography, and component system</p>
+            </div>
 -->
         <div class="section-break"></div>
 
-        <section class="fade-in">
+        <section>
             <p class="section-label">Transformation</p>
             <h2>Before vs After</h2>
 
-            <div class="comparison-grid">
-                <div class="comparison-item stagger-item">
-                    <div class="comparison-label before-label">Before</div>
-                    <img src="Screenshot 2025-03-29 222702.png" alt="Original homepage">
-                </div>
-                <div class="comparison-item stagger-item">
-                    <div class="comparison-label after-label">After</div>
-                    <img src="desktop-homepage.jpg.png" alt="Redesigned homepage">
-                </div>
+            <div class="figure-grid" data-reveal-group>
+                <figure class="figure comparison-item">
+                    <span class="tag">Before</span>
+                    <img loading="lazy" src="Screenshot 2025-03-29 222702.png" alt="Original homepage: white layout with stacked shipping banners, a red strip and a long uppercase menu">
+                </figure>
+                <figure class="figure comparison-item">
+                    <span class="tag">After</span>
+                    <img loading="lazy" src="desktop-homepage.jpg.png" alt="Redesigned homepage: dark oud-wood background, gold logo and the line &quot;This is What Perfumery is Meant to Be&quot;">
+                </figure>
             </div>
 
-            <div class="comparison-grid">
-                <div class="comparison-item stagger-item">
-                    <div class="comparison-label before-label">Before</div>
-                    <img src="Screenshot 2025-03-29 223533.png" alt="Original product page">
-                </div>
-                <div class="comparison-item stagger-item">
-                    <div class="comparison-label after-label">After</div>
-                    <img src="desktop-product.jpg.png" alt="Redesigned product page">
-                </div>
+            <div class="figure-grid" data-reveal-group>
+                <figure class="figure comparison-item">
+                    <span class="tag">Before</span>
+                    <img loading="lazy" src="Screenshot 2025-03-29 223533.png" alt="Original product page: busy header, plain size buttons and a bright blue description box">
+                </figure>
+                <figure class="figure comparison-item">
+                    <span class="tag">After</span>
+                    <img loading="lazy" src="desktop-product.jpg.png" alt="Redesigned product page for Farzana Lilac Musk: large photo, gold title, rating, price and Add to Cart">
+                </figure>
             </div>
         </section>
 
         <div class="section-break"></div>
 
-        <section class="fade-in">
+        <section>
             <p class="section-label">Final Designs</p>
             <h2>Desktop Experience</h2>
-            
+
             <div class="infinite-showcase">
                 <div class="infinite-showcase-container">
                     <div class="showcase-track">
                         <div class="desktop-showcase-item">
-                            <img src="desktop-homepage.jpg.png" alt="Desktop homepage">
+                            <img loading="lazy" src="desktop-homepage.jpg.png" alt="Desktop homepage with gold logo over a dark oud-wood background">
                         </div>
                         <div class="desktop-showcase-item">
-                            <img src="desktop-product.jpg.png" alt="Desktop product page">
+                            <img loading="lazy" src="desktop-product.jpg.png" alt="Desktop product page for Farzana Lilac Musk perfume oil with gallery, price and Add to Cart">
                         </div>
                         <div class="desktop-showcase-item">
-                            <img src="Desktop - 5 (2).png" alt="Desktop cart">
+                            <img loading="lazy" src="Desktop - 5 (2).png" alt="Desktop shopping cart with two items, coupon field, price details and a Checkout button">
                         </div>
                         <div class="desktop-showcase-item">
-                            <img src="Desktop - 8.png" alt="Desktop search">
+                            <img loading="lazy" src="Desktop - 8.png" alt="Desktop search overlay showing recommended products Farzana and Frangi">
                         </div>
                         <div class="desktop-showcase-item">
-                            <img src="Desktop - 12 (1).png" alt="Desktop order confirmation">
+                            <img loading="lazy" src="Desktop - 12 (1).png" alt="Desktop payment success pop-up with payment ID, purchase rating and Back to Home">
                         </div>
-                        <!-- Duplicate for infinite scroll -->
-                        <div class="desktop-showcase-item">
-                            <img src="desktop-homepage.jpg.png" alt="Desktop homepage">
+                        <!-- Duplicate for infinite scroll (hidden from screen readers) -->
+                        <div class="desktop-showcase-item" aria-hidden="true">
+                            <img loading="lazy" src="desktop-homepage.jpg.png" alt="">
                         </div>
-                        <div class="desktop-showcase-item">
-                            <img src="desktop-product.jpg.png" alt="Desktop product page">
+                        <div class="desktop-showcase-item" aria-hidden="true">
+                            <img loading="lazy" src="desktop-product.jpg.png" alt="">
                         </div>
-                        <div class="desktop-showcase-item">
-                            <img src="Desktop - 5 (2).png" alt="Desktop cart">
+                        <div class="desktop-showcase-item" aria-hidden="true">
+                            <img loading="lazy" src="Desktop - 5 (2).png" alt="">
                         </div>
-            
-                        <div class="desktop-showcase-item">
-                            <img src="Desktop - 8.png" alt="Desktop search">
+                        <div class="desktop-showcase-item" aria-hidden="true">
+                            <img loading="lazy" src="Desktop - 8.png" alt="">
                         </div>
-                        <div class="desktop-showcase-item">
-                            <img src="Desktop - 12 (1).png" alt="Desktop order confirmation">
+                        <div class="desktop-showcase-item" aria-hidden="true">
+                            <img loading="lazy" src="Desktop - 12 (1).png" alt="">
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section class="fade-in mobile-showcase">
+        <section class="mobile-showcase">
             <h2>Mobile Experience</h2>
-            
+
             <div class="infinite-showcase">
                 <div class="infinite-showcase-container">
                     <div class="showcase-track">
                         <div class="mobile-showcase-item">
-                            <img src="mobile-homepage.jpg.png" alt="Mobile homepage">
+                            <img loading="lazy" src="mobile-homepage.jpg.png" alt="Mobile homepage with gold logo, tagline and Explore Now button">
                         </div>
                         <div class="mobile-showcase-item">
-                            <img src="ProductPage1 (1).png" alt="Mobile product">
+                            <img loading="lazy" src="ProductPage1 (1).png" alt="Mobile product page for Farzana Lilac Musk with photo, size, quantity and Add to Cart">
                         </div>
                         <div class="mobile-showcase-item">
-                            <img src="ProductPageNotification.png" alt="Mobile collection">
+                            <img loading="lazy" src="ProductPageNotification.png" alt="Mobile product page after adding to cart: button reads Added to Cart and the bag shows 1">
                         </div>
                         <div class="mobile-showcase-item">
-                            <img src="ShoppingCartPage (1).png" alt="Mobile cart">
+                            <img loading="lazy" src="ShoppingCartPage (1).png" alt="Mobile shopping cart with two items, price details and a Checkout button">
                         </div>
                         <div class="mobile-showcase-item">
-                            <img src="ProductPageSearch.png" alt="Mobile search">
+                            <img loading="lazy" src="ProductPageSearch.png" alt="Mobile search overlay with recommended products over a blurred product page">
                         </div>
                         <div class="mobile-showcase-item">
-                            <img src="Order Confirmation (1).png" alt="Mobile profile">
+                            <img loading="lazy" src="Order Confirmation (1).png" alt="Mobile payment success pop-up with payment ID, purchase rating and Back to Home">
+                        </div>
+                        <!-- Duplicate for infinite scroll (hidden from screen readers) -->
+                        <div class="mobile-showcase-item" aria-hidden="true">
+                            <img loading="lazy" src="mobile-homepage.jpg.png" alt="">
+                        </div>
+                        <div class="mobile-showcase-item" aria-hidden="true">
+                            <img loading="lazy" src="ProductPage1 (1).png" alt="">
+                        </div>
+                        <div class="mobile-showcase-item" aria-hidden="true">
+                            <img loading="lazy" src="ProductPageNotification.png" alt="">
+                        </div>
+                        <div class="mobile-showcase-item" aria-hidden="true">
+                            <img loading="lazy" src="ShoppingCartPage (1).png" alt="">
+                        </div>
+                        <div class="mobile-showcase-item" aria-hidden="true">
+                            <img loading="lazy" src="ProductPageSearch.png" alt="">
+                        </div>
+                        <div class="mobile-showcase-item" aria-hidden="true">
+                            <img loading="lazy" src="Order Confirmation (1).png" alt="">
                         </div>
                     </div>
                 </div>
@@ -966,28 +427,24 @@
 
         <div class="section-break"></div>
 
-        <section class="fade-in">
+        <section>
             <p class="section-label">Results</p>
             <h2>Design Impact</h2>
-            
-            <div class="impact-grid">
-                <div class="impact-item stagger-item">
-                    <div class="impact-icon">🎯</div>
+
+            <div class="card-grid">
+                <div class="card">
                     <h4>Streamlined Navigation</h4>
                     <p>Simplified oversized navigation into clean, intuitive system with improved mobile responsiveness</p>
                 </div>
-                <div class="impact-item stagger-item">
-                    <div class="impact-icon">📱</div>
+                <div class="card">
                     <h4>Enhanced Hierarchy</h4>
                     <p>Product names, prices, and CTAs now clearly emphasized with thoughtful typography and spacing</p>
                 </div>
-                <div class="impact-item stagger-item">
-                    <div class="impact-icon">🛍️</div>
+                <div class="card">
                     <h4>Optimized Shopping</h4>
                     <p>Product details reorganized for easy scanning with clean cart design and professional payment process</p>
                 </div>
-                <div class="impact-item stagger-item">
-                    <div class="impact-icon">🔍</div>
+                <div class="card">
                     <h4>Improved Search</h4>
                     <p>Search interface redesigned to stand out when active while maintaining luxury aesthetic</p>
                 </div>
@@ -996,12 +453,12 @@
 
         <div class="section-break"></div>
 
-        <section class="fade-in">
+        <section>
             <p class="section-label">Reflection</p>
             <h2>What I Learned</h2>
-            
-            <div class="reflection-grid">
-                <div class="reflection-section stagger-item">
+
+            <div class="card-grid">
+                <div class="card">
                     <h4>What Worked Well</h4>
                     <ul>
                         <li>Dark luxury palette immediately elevated brand perception and user trust</li>
@@ -1011,7 +468,7 @@
                     </ul>
                 </div>
 
-                <div class="reflection-section stagger-item">
+                <div class="card">
                     <h4>Future Improvements</h4>
                     <ul>
                         <li>Homepage product recommendations could benefit from enhanced typography and better visual hierarchy</li>
@@ -1021,162 +478,38 @@
                 </div>
             </div>
 
-            <h3 class="slide-in">Skills Demonstrated</h3>
-            <div class="skills-grid">
-                <div class="skill-item stagger-item">Problem identification through UX analysis</div>
-                <div class="skill-item stagger-item">User-centered design thinking</div>
-                <div class="skill-item stagger-item">Visual design aligned with brand goals</div>
-                <div class="skill-item stagger-item">Systematic approach to complex redesigns</div>
-                <div class="skill-item stagger-item">Critical evaluation for improvement</div>
-                <div class="skill-item stagger-item">Business impact consideration</div>
+            <h3>Skills Demonstrated</h3>
+            <div class="tag-list" data-reveal-group>
+                <span class="tag">Problem identification through UX analysis</span>
+                <span class="tag">User-centered design thinking</span>
+                <span class="tag">Visual design aligned with brand goals</span>
+                <span class="tag">Systematic approach to complex redesigns</span>
+                <span class="tag">Critical evaluation for improvement</span>
+                <span class="tag">Business impact consideration</span>
             </div>
         </section>
     </div>
 
-    <a href="CVStudio.html" class="next-case-study fade-in">
+    <a href="umiswebsite.html" class="next-case-study" data-reveal>
         <p class="next-label">Next Case Study</p>
-        <h3 class="next-title">AI CV Studio</h3>
-        <p class="next-description">Balancing AI guidance with creative freedom in portfolio building</p>
+        <h3 class="next-title">UMIS Website</h3>
+        <p class="next-description">Giving a student community a proper digital home, and a way to keep it running</p>
         <span class="next-arrow">→</span>
     </a>
 
-    <footer>
-        <div class="container">
-            <p>Oud Collection Redesign • UI/UX Case Study • 2024</p>
+    <footer class="site-footer">
+        <p class="footer-cta">Reach out to me</p>
+        <div class="contact-links">
+            <a href="mailto:rumaysa.fatima09@gmail.com">Email</a>
+            <a href="https://www.linkedin.com/in/rumaysa-fatima/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://www.behance.net/rumaysa_fatima" target="_blank" rel="noopener">Behance</a>
         </div>
+        <p class="footer-copy">© 2026 Rumaysa Fatima</p>
     </footer>
-<script>
-  // Custom cursor with particle trail
-  const cursor = document.querySelector('.cursor');
-  const cursorDot = document.querySelector('.cursor-dot');
-  
-  let mouseX = 0, mouseY = 0;
-  let cursorX = 0, cursorY = 0;
-  let dotX = 0, dotY = 0;
 
-  // Color palette matching your theme
-  const colors = ['#B09B9B', '#A78989', '#633B48', '#5E4545', '#C49CA9'];
-  
-  document.addEventListener('mousemove', (e) => {
-    mouseX = e.clientX;
-    mouseY = e.clientY;
-    
-    // Create particle trail
-    createParticle(e.clientX, e.clientY);
-  });
-
-  function createParticle(x, y) {
-    const particle = document.createElement('div');
-    particle.className = 'trail-particle';
-    
-    // Random size between 4-10px
-    const size = Math.random() * 6 + 4;
-    particle.style.width = size + 'px';
-    particle.style.height = size + 'px';
-    
-    // Random color from palette
-    const color = colors[Math.floor(Math.random() * colors.length)];
-    particle.style.backgroundColor = color;
-    
-    // Slight random offset for natural look
-    const offsetX = (Math.random() - 0.5) * 20;
-    const offsetY = (Math.random() - 0.5) * 20;
-    
-    particle.style.left = (x + offsetX) + 'px';
-    particle.style.top = (y + offsetY) + 'px';
-    
-    document.body.appendChild(particle);
-    
-    // Remove particle after animation
-    setTimeout(() => {
-      particle.remove();
-    }, 800);
-  }
-
-  // Smooth cursor animation
-  function animateCursor() {
-    // Smooth follow with easing
-    cursorX += (mouseX - cursorX) * 0.15;
-    cursorY += (mouseY - cursorY) * 0.15;
-    
-    dotX += (mouseX - dotX) * 0.25;
-    dotY += (mouseY - dotY) * 0.25;
-    
-    cursor.style.left = cursorX + 'px';
-    cursor.style.top = cursorY + 'px';
-    
-    cursorDot.style.left = dotX + 'px';
-    cursorDot.style.top = dotY + 'px';
-    
-    requestAnimationFrame(animateCursor);
-  }
-  
-  animateCursor();
-
-  // Cursor interactions
-  const interactiveElements = document.querySelectorAll('a, button, .project-card');
-  
-  interactiveElements.forEach(el => {
-    el.addEventListener('mouseenter', () => {
-      cursor.style.transform = 'scale(1.5)';
-      cursorDot.style.transform = 'scale(0)';
-    });
-    
-    el.addEventListener('mouseleave', () => {
-      cursor.style.transform = 'scale(1)';
-      cursorDot.style.transform = 'scale(1)';
-    });
-  });
-
-  // Hide custom cursor on touch devices
-  if ('ontouchstart' in window) {
-    cursor.style.display = 'none';
-    cursorDot.style.display = 'none';
-    document.body.style.cursor = 'auto';
-  }
-</script>
-    <script>
-        // Scroll progress bar
-        const scrollProgress = document.getElementById('scrollProgress');
-        
-        window.addEventListener('scroll', () => {
-            const windowHeight = window.innerHeight;
-            const documentHeight = document.documentElement.scrollHeight - windowHeight;
-            const scrolled = window.scrollY;
-            const progress = (scrolled / documentHeight) * 100;
-            
-            scrollProgress.style.width = progress + '%';
-        });
-
-        // Intersection Observer for scroll animations
-        const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -50px 0px'
-        };
-        
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                }
-            });
-        }, observerOptions);
-        
-        // Observe all animated elements
-        document.addEventListener('DOMContentLoaded', () => {
-            const fadeElements = document.querySelectorAll('.fade-in');
-            const slideElements = document.querySelectorAll('.slide-in');
-            const staggerElements = document.querySelectorAll('.stagger-item');
-            
-            fadeElements.forEach(el => observer.observe(el));
-            slideElements.forEach(el => observer.observe(el));
-            
-            // Stagger animation for items in a group
-            staggerElements.forEach((el, index) => {
-                el.style.transitionDelay = `${index * 0.1}s`;
-                observer.observe(el);
-            });
-        });
-    </script>
+    <script src="toc.js" defer></script>
+    <script src="lightbox.js" defer></script>
+    <script src="motion.js" defer></script>
+    <script src="cursor.js" defer></script>
 </body>
 </html>

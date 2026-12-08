@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UMIS Website Case Study</title>
+    <link rel="icon" href="RumyLogo.png" type="image/png">
+    <link rel="stylesheet" href="portfolio.css">
+    <style>
+        /* Page-unique components only; everything else is in portfolio.css */
+
+        /* Three images side by side */
+        .triple-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: var(--space-20);
+            margin: var(--space-40) 0 10px;
+        }
+
+        .triple-grid .image-container {
+            height: 220px;
+        }
+
+        @media (max-width: 768px) {
+            .triple-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="scroll-progress"></div>
+
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="allproj.html" class="active">Projects</a></li>
+            <li><a href="bio.html">Bio</a></li>
+            <li><a href="https://drive.google.com/file/d/1zK-V6wiQ66ybcEyTerjuPo0Z_oLqxKnx/view?usp=sharing" target="_blank" rel="noopener">CV</a></li>
+        </ul>
+    </nav>
+
+    <div class="back-button-container">
+        <a href="allproj.html" class="back-button">← Back to Projects</a>
+    </div>
+
+    <h1 data-reveal>UMIS Website</h1>
+    <p class="subtitle" data-reveal>Giving a student community a proper digital home, and a way to keep it running</p>
+
+    <div class="container">
+        <section>
+            <div class="meta-grid">
+                <div class="meta-item">
+                    <span class="meta-label">Role</span>
+                    <span class="meta-value">UX Researcher & Designer</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">Team</span>
+                    <span class="meta-value">President, Developer, Designer and myself</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">My Focus</span>
+                    <span class="meta-value">Personas, sitemap, Figma design system, prayer times API and the Google Sheets content system</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">Tools</span>
+                    <span class="meta-value">Figma, Claude</span>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <p class="section-label">Context</p>
+            <h2>From a Linktree to a Home</h2>
+            <p>The University of Melbourne Islamic Society (UMIS) had no real web presence. Their entire online footprint was a Linktree: functional for sharing links, but unable to communicate identity, build trust with external stakeholders, or properly serve a growing student community.</p>
+            <p>Two things brought this project to life. An <strong>ACNC requirement</strong> for their grant meant the organisation needed a formal, transparent public presence. And the President wanted to give members a proper digital home, something that actually felt like UMIS. We had one month to design and ship it.</p>
+
+            <div class="stats-grid">
+                <div class="stat">
+                    <span class="stat-number">1</span>
+                    <span class="stat-label">Month to Ship</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">3</span>
+                    <span class="stat-label">Personas</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">8</span>
+                    <span class="stat-label">Pages</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">6</span>
+                    <span class="stat-label">No-Code Content Types</span>
+                </div>
+            </div>
+
+            <p>It was a small team: the President as stakeholder, a developer, and a friend and me handling design and research. None of us had shipped a project like this together before, which meant I had to move across design, problem-solving and communication all at once.</p>
+
+            <div class="image-container">Final website hero / homepage</div>
+            <p class="image-caption">The UMIS homepage</p>
+        </section>
+
+        <div class="section-break"></div>
+
+        <section>
+            <p class="section-label">Research</p>
+            <h2>Who Walks Through the Door?</h2>
+            <p>The President gave us the context we needed to understand who visits UMIS online. From there, I developed three personas.</p>
+
+            <div class="persona-grid" data-reveal-group>
+                <div class="persona">
+                    <div class="persona-name">Ahmed</div>
+                    <div class="persona-role">First-year BA • New to campus</div>
+
+                    <div class="persona-section">
+                        <h5>Context</h5>
+                        <p>Doesn't yet have many Muslim friends on campus. Looking for community and belonging.</p>
+                    </div>
+
+                    <div class="persona-section">
+                        <h5>Primary Goal</h5>
+                        <p>Find Muslim community, discover beginner-friendly events, locate prayer spaces</p>
+                    </div>
+
+                    <div class="persona-section">
+                        <h5>Secondary Goal</h5>
+                        <p>Understand how to get involved without feeling pressured</p>
+                    </div>
+                </div>
+
+                <div class="persona">
+                    <div class="persona-name">Sarah</div>
+                    <div class="persona-role">Third-year BSc • Regular attendee</div>
+
+                    <div class="persona-section">
+                        <h5>Context</h5>
+                        <p>Regular musallah user, socially connected, busy schedule. Already knows the society well.</p>
+                    </div>
+
+                    <div class="persona-section">
+                        <h5>Primary Goal</h5>
+                        <p>Quickly check prayer and Jumu'ah times, find events that fit her timetable</p>
+                    </div>
+
+                    <div class="persona-section">
+                        <h5>Secondary Goal</h5>
+                        <p>Discover lesser-known musallah locations, share events with friends</p>
+                    </div>
+                </div>
+
+                <div class="persona">
+                    <div class="persona-name">John</div>
+                    <div class="persona-role">External • Governance / ACNC</div>
+
+                    <div class="persona-section">
+                        <h5>Context</h5>
+                        <p>Representative from an oversight body. Visits infrequently but formally, and needs to verify quickly.</p>
+                    </div>
+
+                    <div class="persona-section">
+                        <h5>Primary Goal</h5>
+                        <p>Verify legitimacy and compliance, understand organisational structure, access official documentation</p>
+                    </div>
+
+                    <div class="persona-section">
+                        <h5>Pain Points</h5>
+                        <p>Lack of transparency, unclear governance, difficulty finding formal information</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="note">
+                <p>These personas were not validated through formal interviews, as time and access didn't allow for it. The President's deep knowledge of the community was our primary source, so I treated them as informed starting points rather than finished truths. Post-launch surveys and usability testing are how I'll pressure-test them.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Eight Pages, Each With a Job</h2>
+            <p>I mapped out an 8-page structure, making sure every page directly served at least one persona's primary goal. The sitemap also became a useful tool for conversations with the President: a concrete way to align on what content the site actually needed, and what could wait.</p>
+
+            <div class="image-container">Sitemap and user flows</div>
+            <p class="image-caption">Every page mapped to a persona's primary goal</p>
+        </section>
+
+        <div class="section-break"></div>
+
+        <section>
+            <p class="section-label">Design Process</p>
+            <h2>Welcoming Without Being Generic</h2>
+            <p>The site had to feel welcoming and community-oriented without looking like a template. We went through multiple mood boards before settling on a visual direction that felt right. Once we had it, I built out the Figma design system so components stayed consistent across pages and handoff to the developer was clean and unambiguous.</p>
+
+            <div class="triple-grid" data-reveal-group>
+                <div class="image-container">Mood board</div>
+                <div class="image-container">Design system</div>
+                <div class="image-container">Components</div>
+            </div>
+            <p class="image-caption">Mood boards, Figma design system and component library</p>
+        </section>
+
+        <section>
+            <h2>Three Tries to Get Quick Links Right</h2>
+            <p>Quick links were a small feature that went through three quite different versions. The decisions behind each say a lot about how we were thinking about users throughout.</p>
+
+            <div class="process-steps" data-reveal-group>
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h4>The 2×2 Card Grid</h4>
+                    <p>Four prominent cards linking to key pages. They looked solid on desktop. Then we checked mobile and realised returning users like Sarah would have to scroll past all four before reaching prayer times and events, the things she actually came for. Quick links are edge cases. Prayer and events are core.</p>
+                    <span class="verdict">Dropped</span>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h4>Smaller Buttons Below the Hero</h4>
+                    <p>We scaled the cards down to compact buttons and moved them lower on the page. Better, but they still felt disconnected from the hero section, and the visual hierarchy wasn't convincing. The page didn't read as a coherent whole.</p>
+                    <span class="verdict">Dropped</span>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h4>Integrated Into the Hero</h4>
+                    <p>We embedded the quick-access buttons directly in the hero, visually balanced so they don't dominate, just available. Core content like prayer times and events sits immediately below for users who need it fast. Quick links are accessible without interrupting anyone who needs something else first.</p>
+                    <span class="verdict final">Shipped</span>
+                </div>
+            </div>
+
+            <div class="triple-grid" data-reveal-group>
+                <div class="image-container">Version 1: 2×2 grid</div>
+                <div class="image-container">Version 2: buttons below hero</div>
+                <div class="image-container">Version 3: in the hero</div>
+            </div>
+            <p class="image-caption">The three iterations of the homepage quick links</p>
+        </section>
+
+        <div class="section-break"></div>
+
+        <section>
+            <p class="section-label">Problem Solving</p>
+            <h2>The Two Problems We Hadn't Planned For</h2>
+            <p>Partway through the build, two gaps surfaced that weren't in the original brief. Neither was the core design challenge. They were engineering and systems problems, but both would have made the site fail long-term if we hadn't caught and solved them.</p>
+
+            <h3>Prayer Times That Update Themselves</h3>
+            <p>A static timetable would go out of date immediately and need someone to update it by hand, which isn't realistic for a volunteer-run society. Prayer times needed to update dynamically.</p>
+            <p>I researched third-party prayer time APIs, found a reliable provider, worked out the integration method, wrote the implementation code and documentation, and handed it to the developer.</p>
+
+            <div class="callout">
+                <p class="callout-label">Result</p>
+                <p>Prayer times now update automatically. No one ever has to touch them.</p>
+            </div>
+
+            <h3>A Content System the Committee Can Actually Use</h3>
+            <p>Mid-build we realised that the President, and every committee member after them, would need to make regular updates: new events, urgent announcements, resource links, donation campaigns. But no one on the committee knows how to code. A site no one can maintain isn't a long-term solution.</p>
+            <p>I researched using Google Sheets as a lightweight backend, designed the full data structure for each content type, used Claude to work through the JavaScript, and set up and documented the whole system before handoff.</p>
+
+            <div class="image-container">Google Sheets content structure</div>
+            <p class="image-caption">The spreadsheet that powers the site's content</p>
+
+            <h3>What Admin Can Now Control, With No Code</h3>
+            <div class="card-grid">
+                <div class="card">
+                    <h4>Alert Banner</h4>
+                    <p>Urgent notices across the top of every page, such as prayer location changes or cancellations</p>
+                </div>
+                <div class="card">
+                    <h4>Official Announcements</h4>
+                    <p>Published directly from a spreadsheet row</p>
+                </div>
+                <div class="card">
+                    <h4>Events Listing</h4>
+                    <p>Add, edit or remove events and all their details</p>
+                </div>
+                <div class="card">
+                    <h4>Resources</h4>
+                    <p>Update member-facing resources independently</p>
+                </div>
+                <div class="card">
+                    <h4>Donation Campaign Links</h4>
+                    <p>Swap campaigns without touching the site</p>
+                </div>
+                <div class="card">
+                    <h4>Homepage Slideshow</h4>
+                    <p>Control what's featured without developer involvement</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-break"></div>
+
+        <section>
+            <p class="section-label">Outcomes</p>
+            <h2>What We Shipped</h2>
+            <p>The site is built and going live shortly. Testing and surveys are planned for post-launch, so this case study reflects the design and build phase. A live link will be added once the site is public.</p>
+
+            <div class="card-grid">
+                <div class="card">
+                    <h4>A Real Community Presence</h4>
+                    <p>Replaced a Linktree with a full website that communicates UMIS's identity and welcomes new students like Ahmed.</p>
+                </div>
+                <div class="card">
+                    <h4>Live Prayer Times</h4>
+                    <p>Dynamically updated via API, with no manual effort needed from anyone.</p>
+                </div>
+                <div class="card">
+                    <h4>ACNC Compliance</h4>
+                    <p>About Us, governance information and contact details are clearly surfaced, satisfying the grant requirement and building trust with visitors like John.</p>
+                </div>
+                <div class="card">
+                    <h4>Committee-Owned Content</h4>
+                    <p>Admin can update six types of site content from Google Sheets. No developer needed for day-to-day changes.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-break"></div>
+
+        <section>
+            <p class="section-label">Reflection</p>
+            <h2>What I Learnt</h2>
+
+            <div class="card-grid">
+                <div class="card">
+                    <h4>Think Beyond the Screen</h4>
+                    <p>The most impactful thing I did wasn't a layout decision. It was building the content system. Sustainability and maintainability matter as much as design quality.</p>
+                </div>
+                <div class="card">
+                    <h4>Every Layout Came From an Insight</h4>
+                    <p>Each version of the homepage was driven by a specific insight about user behaviour. The quick links story is that process working as it should.</p>
+                </div>
+                <div class="card">
+                    <h4>Stakeholder Management Is Part of the Job</h4>
+                    <p>Keeping communication clear between the President and the developer, translating vision into brief and brief into spec, was as much my role as anything in Figma.</p>
+                </div>
+            </div>
+
+            <h3>What I'd Do Differently</h3>
+            <ul>
+                <li><strong>Talk to users earlier.</strong> Even a few quick chats with students would have strengthened the personas and given them real grounding.</li>
+                <li><strong>Plan the admin content system at the start, not mid-build.</strong> It would have shaped some earlier design decisions upstream.</li>
+                <li><strong>Define testing questions and success metrics before launch</strong> to give the post-launch research a clear baseline.</li>
+            </ul>
+        </section>
+    </div>
+
+    <a href="covecasestudy.html" class="next-case-study" data-reveal>
+        <p class="next-label">Next Case Study</p>
+        <h3 class="next-title">Cove: Pause, reflect, begin</h3>
+        <p class="next-description">Designing for the moment between knowing and starting</p>
+        <span class="next-arrow">→</span>
+    </a>
+
+    <footer class="site-footer">
+        <p class="footer-cta">Reach out to me</p>
+        <div class="contact-links">
+            <a href="mailto:rumaysa.fatima09@gmail.com">Email</a>
+            <a href="https://www.linkedin.com/in/rumaysa-fatima/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://www.behance.net/rumaysa_fatima" target="_blank" rel="noopener">Behance</a>
+        </div>
+        <p class="footer-copy">© 2026 Rumaysa Fatima</p>
+    </footer>
+
+    <script src="toc.js" defer></script>
+    <script src="lightbox.js" defer></script>
+    <script src="motion.js" defer></script>
+    <script src="cursor.js" defer></script>
+</body>
+</html>

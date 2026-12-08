@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cove Case Study</title>
+    <link rel="icon" href="RumyLogo.png" type="image/png">
+    <link rel="stylesheet" href="portfolio.css">
+
+</head>
+<body>
+    <div class="scroll-progress"></div>
+
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="allproj.html" class="active">Projects</a></li>
+            <li><a href="bio.html">Bio</a></li>
+            <li><a href="https://drive.google.com/file/d/1zK-V6wiQ66ybcEyTerjuPo0Z_oLqxKnx/view?usp=sharing" target="_blank" rel="noopener">CV</a></li>
+        </ul>
+    </nav>
+
+    <div class="back-button-container">
+        <a href="allproj.html" class="back-button">← Back to Projects</a>
+    </div>
+
+    <h1 data-reveal>Cove: Pause, reflect, begin </h1>
+    <p class="subtitle" data-reveal>Designing for the moment between knowing and starting</p>
+
+    <div class="container">
+        <section>
+            <div class="meta-grid">
+                <div class="meta-item">
+                    <span class="meta-label">Role</span>
+                    <span class="meta-value">UX Researcher & Designer</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">Team</span>
+                    <span class="meta-value">7 designers · 12 weeks, Semester 2, 2026</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">My Focus</span>
+                    <span class="meta-value">The Router concept + the locked-out flow</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">Tools</span>
+                    <span class="meta-value">Figma, Affinity Mapping, SUS</span>
+                </div>
+            </div>
+
+            <div class="case-summary">
+                <div class="summary-row">
+                    <h3 class="summary-label">The problem</h3>
+                    <p>Students rarely procrastinate because they don't know what to do. The block is emotional: a brief moment between knowing and starting, and scrolling fills it. Most productivity apps respond with tracking or blocking, which adds guilt to a moment that already feels bad.</p>
+                </div>
+                <div class="summary-row">
+                    <h3 class="summary-label">What I did</h3>
+                    <ul class="summary-list">
+                        <li>Brought research on task initiation to the team, giving eight concepts one evidence-based framework</li>
+                        <li>Designed <strong>The Router</strong>, my concept, which became Cove's "I'm stuck" pathway</li>
+                        <li>Came up with and designed the entire <strong>locked-out flow</strong>: what Cove does when someone opens a blocked app</li>
+                        <li>Drafted the first rich pictures</li>
+                        <li>Mapped the overall user flow, wrote the testing task scenarios and facilitated two of the eleven sessions</li>
+                    </ul>
+                </div>
+                <div class="summary-row">
+                    <h3 class="summary-label">The outcome</h3>
+                    <p><strong>Cove</strong>, an app that meets avoidance with reflection instead of restriction. Eleven students tested the prototype and rated it <strong>84.6 on the System Usability Scale (SUS)</strong>, well above the 68 benchmark. Testing showed both written reflections were the main friction: even participants who called them good friction admitted they would type anything to get past, so I proposed replacing typing with a quick rating. We haven't yet shown it changes behaviour; a field study is the next step.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <p class="section-label">Overview</p>
+            <h2>What If Procrastination Isn't a Discipline Problem?</h2>
+            <p>Students rarely lack the knowledge of what to do. What stops them is a brief emotional block between knowing and starting, and scrolling offers something instant and safe.</p>
+            <p>Most productivity apps respond by tracking or blocking. Our team of seven designed <strong>Cove</strong>, an app that interrupts avoidance at the moment it happens, using reflection and gentle support instead of restriction. Students choose which apps to restrict and how much time they allow themselves. When they open one, Cove <strong>checks in</strong> instead of simply blocking them, and responds to why they are there.</p>
+
+            <div class="stats-grid">
+                <div class="stat">
+                    <span class="stat-number">13</span>
+                    <span class="stat-label">Interviews</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">8</span>
+                    <span class="stat-label">Concepts Tested</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">11</span>
+                    <span class="stat-label">Test Participants</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">84.6</span>
+                    <span class="stat-label">Average SUS</span>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-break"></div>
+
+        <section>
+            <p class="section-label">Empathise</p>
+            <h2>The Gap Between Knowing and Starting</h2>
+            <p>You have a deadline in a few hours and still haven't finished the first phase. You've tried everything to summon the motivation. You genuinely want to do well, yet the pull of temporary joy keeps winning.</p>
+            <p>At first I saw this as a phone-use problem. We set out to understand students who struggle to turn intention into action when instant digital rewards compete with long-term goals.</p>
+
+            <h3>A Problem With Many Players</h3>
+            <p>I drafted the first rich pictures, which the team developed into a map of everyone involved. At the centre is the student, with their future self paying for today's shortcuts. Around them are parents, educators and mental health professionals who want them to succeed, and entertainment platforms, creators and advertisers whose business depends on attention. Productivity apps sit in the middle, meant to help but often mimicking the problem by asking students to manage their own behaviour.</p>
+
+            <figure class="figure">
+                <img src="Rich_Picture.jpg" alt="Rich picture: a stressed young adult at the centre, pulled between peers, family, educators, platforms and advertisers">
+                <figcaption>Mapping who is involved in student procrastination</figcaption>
+            </figure>
+            <p>The literature told a similar story. One estimate puts procrastination at <strong>80–95%</strong> of college students (<a class="cite" href="#ref-ratishvili-2025">Ratishvili, 2025</a>), and <strong>94%</strong> of students in one study felt less happy after delaying work (<a class="cite" href="#ref-fadeyi-2026">Fadeyi et al., 2026</a>). A 2026 systematic review of 27 studies traced it to fear of failure, perfectionism and poor emotion regulation, and warned that planners and reminders alone are not enough (<a class="cite" href="#ref-ramadhani-2026">Ramadhani et al., 2026</a>).</p>
+        </section>
+
+        <section>
+            <h2>Six Things Students Told Us</h2>
+            <p>We interviewed 13 people: 11 students (four of whom also create content), one educator and one parent. Six findings kept coming back.</p>
+
+            <div class="card-grid three">
+                <div class="card finding">
+                    <span class="card-num" aria-hidden="true">01</span>
+                    <h4>Avoidance is emotional, not about difficulty</h4>
+                    <p>Students avoided tasks that felt overwhelming "even if it's simple"; doomscrolling was an "escape mechanism"</p>
+                    <p class="card-outcome"><span class="step-outcome-label">What it meant</span>Respond to the feeling, not just the schedule</p>
+                </div>
+                <div class="card finding">
+                    <span class="card-num" aria-hidden="true">02</span>
+                    <h4>Self-set limits get overridden</h4>
+                    <p>"Ignore" and "15 more minutes" became part of the habit</p>
+                    <p class="card-outcome"><span class="step-outcome-label">What it meant</span>A limit needs a reason to hold, not just a button</p>
+                </div>
+                <div class="card finding">
+                    <span class="card-num" aria-hidden="true">03</span>
+                    <h4>Productivity apps get adopted, then abandoned</h4>
+                    <p>Pomodoro and habit apps dropped quickly: "too many steps," constant reminders</p>
+                    <p class="card-outcome"><span class="step-outcome-label">What it meant</span>Keep setup light and avoid nagging</p>
+                </div>
+                <div class="card finding">
+                    <span class="card-num" aria-hidden="true">04</span>
+                    <h4>The phone is also a work tool</h4>
+                    <p>Instagram and TikTok used for messaging clubs, finding recipes and posting content</p>
+                    <p class="card-outcome"><span class="step-outcome-label">What it meant</span>Avoid blanket blocking; keep messaging and calls available</p>
+                </div>
+                <div class="card finding">
+                    <span class="card-num" aria-hidden="true">05</span>
+                    <h4>Social presence helps and distracts</h4>
+                    <p>A friend "locked in" pulls people into focus, but chat can become the distraction</p>
+                    <p class="card-outcome"><span class="step-outcome-label">What it meant</span>Make shared presence optional, mutual and quiet</p>
+                </div>
+                <div class="card finding">
+                    <span class="card-num" aria-hidden="true">06</span>
+                    <h4>Guilt tracks wasted time</h4>
+                    <p>Doomscrolling felt worse than substitute tasks like cleaning or painting</p>
+                    <p class="card-outcome"><span class="step-outcome-label">What it meant</span>Reward real progress, keep the tone non-punitive</p>
+                </div>
+            </div>
+
+            <p>The adults in the picture confirmed it from the outside. A parent felt she could only advise a grown-up child, and an educator saw students secretly using devices in class and pasting AI answers without engaging with them. Take the phone away and the avoidance simply moves.</p>
+        </section>
+
+        <section>
+            <h2>Why Some Students Can't Start</h2>
+            <p>Alongside Cove, I was researching <strong>task initiation</strong>: why some university students, particularly those with ADHD or executive-function differences, find it hard to start self-directed work at all. Not everyone with ADHD procrastinates, but research ties this difficulty to emotion dysregulation and self-esteem rather than poor time management (<a class="cite" href="#ref-bodalski-2023">Bodalski et al., 2023</a>), and executive-function difficulties are linked to real, measurable impairment in adults with ADHD (<a class="cite" href="#ref-rosello-2020">Roselló et al., 2020</a>).</p>
+            <p>Two findings shaped how I approached Cove. Coping strategies span cognitive, behavioural, psychological and social domains, with no single strategy that works for everyone (<a class="cite" href="#ref-kreider-2019">Kreider et al., 2019</a>). And ADHD symptoms fluctuate by moment and context, not just by person (<a class="cite" href="#ref-koch-2021">Koch et al., 2021</a>). Students get stuck for different reasons at different moments, yet most tools intervene without knowing which reason applies right now.</p>
+
+            <p>That's the gap my concept, <strong>The Router</strong>, set out to close: instead of guessing why a student is stuck, it asks them.</p>
+        </section>
+
+        <div class="section-break"></div>
+
+        <section>
+            <p class="section-label">Define</p>
+            <h2>It Was Never About Discipline</h2>
+            <p>We kept our audience deliberately broad, including content creators, high-school students and a student with ADHD who also faces the same issues to a different degree. Every thread pointed the same way: students usually know what they need to do. What stops them is a momentary block when the task feels vague, too big or too risky to attempt imperfectly.</p>
+            <p>That shaped our direction. We would not punish phone use or build another system to maintain. We would respond to the moment of avoidance itself.</p>
+
+            <div class="callout">
+                <p class="callout-label">Design Question</p>
+                <p>How might we lower the emotional cost of starting, without punishing phone use or adding another system to maintain?</p>
+            </div>
+
+            <h3>Seven Students, Seven Kinds of Stuck</h3>
+            <p>Each of us wrote a persona for the part of the problem we were designing for.</p>
+
+            <div class="persona-grid" data-reveal-group>
+                <div class="persona is-mine">
+                    <div class="persona-head">
+                        <span class="tag">My persona</span>
+                        <div class="persona-name">Michelle, 20</div>
+                        <div class="persona-role">The overwhelmed avoider</div>
+                    </div>
+                    <div class="persona-section">
+                        <h5>Who they are</h5>
+                        <p>Procrastinates selectively on emotionally heavy tasks, not simple ones</p>
+                    </div>
+                    <div class="persona-section">
+                        <h5>What they need</h5>
+                        <p>Reassurance and tiny steps instead of countdowns</p>
+                    </div>
+                </div>
+                <div class="persona">
+                    <div class="persona-name">Alex, 20</div>
+                    <div class="persona-role">The uncertain starter</div>
+                    <div class="persona-section"><h5>Who they are</h5><p>Wants progress but gets stuck deciding where to begin</p></div>
+                    <div class="persona-section"><h5>What they need</h5><p>A small goal with a clear endpoint</p></div>
+                </div>
+                <div class="persona">
+                    <div class="persona-name">Christie</div>
+                    <div class="persona-role">The burnout</div>
+                    <div class="persona-section"><h5>Who they are</h5><p>Third-year student who only works on study dates with friends</p></div>
+                    <div class="persona-section"><h5>What they need</h5><p>Energy to start, without more guilt</p></div>
+                </div>
+                <div class="persona">
+                    <div class="persona-name">Ethan, 21</div>
+                    <div class="persona-role">The last-minute starter</div>
+                    <div class="persona-section"><h5>Who they are</h5><p>Cares about grades but leaves work until the deadline</p></div>
+                    <div class="persona-section"><h5>What they need</h5><p>Organisation that doesn't become another job</p></div>
+                </div>
+                <div class="persona">
+                    <div class="persona-name">Jennie, 21</div>
+                    <div class="persona-role">The dual-role creator</div>
+                    <div class="persona-section"><h5>Who they are</h5><p>Student and social media manager: "I can't just block Instagram, that's where my clients message me"</p></div>
+                    <div class="persona-section"><h5>What they need</h5><p>Accountability without losing work features</p></div>
+                </div>
+                <div class="persona">
+                    <div class="persona-name">Aisha, 20</div>
+                    <div class="persona-role">The self-aware strategist</div>
+                    <div class="persona-section"><h5>Who they are</h5><p>"I always know I'm avoiding something. I need something that doesn't let me argue my way out of it."</p></div>
+                    <div class="persona-section"><h5>What they need</h5><p>Limits she can't dismiss with one tap</p></div>
+                </div>
+                <div class="persona">
+                    <div class="persona-name">Lyla, 20</div>
+                    <div class="persona-role">The screen time monitor</div>
+                    <div class="persona-section"><h5>Who they are</h5><p>Sees her scrolling time but still struggles to change the balance</p></div>
+                    <div class="persona-section"><h5>What they need</h5><p>Insight that leads to change</p></div>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-break"></div>
+
+        <section>
+            <p class="section-label">Research</p>
+            <h2>Finding the Spine Behind Eight Ideas</h2>
+            <p>We acknowledge this is an oversaturated market, but we found a gap where most apps treat compulsive phone use as the problem to be solved, not as a symptom of something underneath it.</p>
+            <h3>Where Existing Tools Fall Short</h3>
+            <div class="card-grid three">
+                <div class="card">
+                    <h4>Reminder tools</h4>
+                    <p>Apps, notifications and tactile cues (<a class="cite" href="#ref-becker-1999">Becker, 1999</a>) assume the student forgot.</p>
+                    <p class="card-meta"><strong>Blind spot:</strong> no help when the block is fear of failing again, or a task that isn't motivating</p>
+                </div>
+                <div class="card">
+                    <h4>Task-breakdown tools</h4>
+                    <p>AI apps that split work into micro-steps assume the student is overwhelmed.</p>
+                    <p class="card-meta"><strong>Blind spot:</strong> irrelevant when the student already knows the first step and still can't take it</p>
+                </div>
+                <div class="card">
+                    <h4>Adaptive tools</h4>
+                    <p>Just-in-time adaptive interventions (JITAIs) deliver support at the right moment based on a person's changing state (<a class="cite" href="#ref-nahum-shani-2018">Nahum-Shani et al., 2018</a>), and ambient designs soften the alert itself (<a class="cite" href="#ref-lee-2023">Lee et al., 2023</a>).</p>
+                    <p class="card-meta"><strong>Blind spot:</strong> they still have to decide what support to give</p>
+                </div>
+            </div>
+
+            <div class="callout">
+                <p class="callout-label">The question I brought to the team</p>
+                <p>What if the barrier itself needs understanding, moment to moment, before any system can know what support helps?</p>
+            </div>
+
+            <p>To give eight divergent concepts a shared spine, I researched beyond the procrastination literature we already had, so every design decision had evidence behind it. I drew on three bodies of work.</p>
+
+            <h3>Procrastination as Mood Regulation</h3>
+            <p><a class="cite" href="#ref-sirois-2013">Sirois and Pychyl (2013)</a> framed procrastination as an emotion problem rather than a time-management one, which is why Cove leans on reassurance and normalising language instead of countdowns.</p>
+
+            <h3>Just-in-Time Adaptive Interventions</h3>
+            <p>A single fixed rule is weaker than a system that reads context and adapts (<a class="cite" href="#ref-nahum-shani-2018">Nahum-Shani et al., 2018</a>). The framework names four parts, decision points, tailoring variables, decision rules and proximal outcomes, which later gave Cove's locked-out flow its logic.</p>
+
+            <h3>Two Pathways From TypeOut</h3>
+            <p><a class="cite" href="#ref-xu-2022">Xu et al. (2022)</a> gave us a validated mechanism, typed self-affirmation, instead of a friction ritual invented from scratch. TypeOut also let me draw a precise line between Cove's two pathways, and that distinction did more than any single screen to stop the interruptions reading as one blunt mechanism:</p>
+
+            <div class="pathway">
+                <span class="pathway-tag">Typed reflection</span>
+                <p>For impulsive, reflexive opens. It slows a reach that hasn't involved thought yet.</p>
+            </div>
+            <div class="pathway">
+                <span class="pathway-tag">Tip or redirect</span>
+                <p>For stalled, intentional avoidance. The decision is already made, so typing a pledge would do nothing.</p>
+            </div>
+
+            <p>Across all three, the conclusion was the same: <strong>restriction fails without genuine reflection.</strong></p>
+        </section>
+
+        <div class="section-break"></div>
+
+        <section>
+            <p class="section-label">Ideate</p>
+            <h2>Eight Ideas, One Question</h2>
+            <p>Between us we developed eight early concepts and tested each with interview participants to see which fitted the problem, and why.</p>
+
+            <div class="card-grid concept-grid">
+                <div class="card is-mine">
+                    <div class="card-tags"><span class="tag">My concept</span><span class="tag">Fed into Cove</span></div>
+                    <h4>The Router</h4>
+                    <p>Name the task, pick a "flavour of stuck," get the smallest next step</p>
+                    <p class="card-meta"><strong>Testing showed:</strong> Calming and well understood. Participants wanted it on laptop; one read its green gradient as a gardening app</p>
+                </div>
+                <div class="card">
+                    <div class="card-tags"><span class="tag">Fed into Cove</span></div>
+                    <h4>LockIn</h4>
+                    <p>AI splits an assignment into timed subtasks and compares task time with scroll time</p>
+                    <p class="card-meta"><strong>Testing showed:</strong> Low-effort start liked; the comparison backfired for one participant</p>
+                </div>
+                <div class="card">
+                    <div class="card-tags"><span class="tag">Fed into Cove</span></div>
+                    <h4>TICKET</h4>
+                    <p>Declare a goal before opening an app</p>
+                    <p class="card-meta"><strong>Testing showed:</strong> Liked for goal-directed use, but goals could be gamed</p>
+                </div>
+                <div class="card">
+                    <div class="card-tags"><span class="tag">Fed into Cove</span></div>
+                    <h4>Pair Up</h4>
+                    <p>Co-work on video and "punish" a distracted partner</p>
+                    <p class="card-meta"><strong>Testing showed:</strong> Most enthusiastic reaction, but with privacy concerns</p>
+                </div>
+                <div class="card">
+                    <div class="card-tags"><span class="tag">Fed into Cove</span></div>
+                    <h4>Idle</h4>
+                    <p>A pet whose energy drains while you scroll</p>
+                    <p class="card-meta"><strong>Testing showed:</strong> "Cute in the beginning, not cute at the end"</p>
+                </div>
+                <div class="card">
+                    <h4>Add Ads</h4>
+                    <p>Unskippable ads added to distracting apps</p>
+                    <p class="card-meta"><strong>Testing showed:</strong> Clearest rejection: invasive and easy to work around</p>
+                </div>
+                <div class="card">
+                    <div class="card-tags"><span class="tag">Fed into Cove</span></div>
+                    <h4>Intent Mode</h4>
+                    <p>Choose a purpose first; hide the feed for creators</p>
+                    <p class="card-meta"><strong>Testing showed:</strong> Relevant to creators; the interface confused several participants</p>
+                </div>
+                <div class="card">
+                    <div class="card-tags"><span class="tag">Fed into Cove</span></div>
+                    <h4>Intention Checkpoint</h4>
+                    <p>Write one idea before asking AI for help</p>
+                    <p class="card-meta"><strong>Testing showed:</strong> Prompted clarity, but "write first" blocked people who didn't know where to start</p>
+                </div>
+            </div>
+
+            <p>Restriction and reward concepts tested weakest. Ideas that lowered the emotional cost of starting, or asked why a person was there, did best. Tone mattered as much as function: two concepts with similar jobs landed very differently depending on whether they felt supportive or pressuring.</p>
+        </section>
+
+        <section>
+            <h2>My Idea: Treating Starting as a Diagnosis</h2>
+            <p>Most student tools assume a discipline problem and respond with tracking or blocking. <strong>The Router</strong> treats starting as a diagnosis problem. The user names one task, picks a "flavour of stuck" (Unclear, Dread, Fear, Low Battery, Momentum, Distraction or Something Else), and gets the smallest useful step. Each flavour leads to its own solution: a student who fears doing it badly, for example, gets a <strong>Permission Slip</strong> that gives them permission to start imperfectly.</p>
+
+            <p>I defined success as <strong>starting, not output</strong>: did a stalled intention become behaviour at all? One participant called the Permission Slip toggle "kind of like a stress relief" and found the Router more comfortable than a deadline-driven concept. Another ranked it in her top three.</p>
+
+            <figure class="figure">
+                <img loading="lazy" src="the_router_screens_mockup.png" alt="Six Router screens: splash, name the task, pick a flavour of stuck, first step, permission slip, feedback">
+                <figcaption>Splash screen, task screen, flavour of stuck screen, two solution screens, feedback screen</figcaption>
+            </figure>
+
+            <h3>Where My Idea Fell Short</h3>
+            <ul>
+                <li><strong>It waits to be opened.</strong> It only helps a stuck student who chooses to open it, and my interviews showed that apps get adopted, then dropped.</li>
+                <li><strong>Naming the feeling can become its own ritual.</strong> Picking a "flavour" risks becoming one more productive-looking way to delay.</li>
+                <li><strong>Context and first impressions mattered.</strong> Participants thought it would also be good to have it on a desktop where assignments happen.</li>
+            </ul>
+            <p>Those limits shaped Cove. Instead of waiting for students to open a separate app, the check-in appears at the moment avoidance actually happens.</p>
+        </section>
+
+        <section>
+            <h2>From Eight Ideas to One Product</h2>
+            <p>Our final design mixed our existing ideas with improvements based on users and context.</p>
+
+            <ul>
+                <li><strong>The Router</strong> became Cove's "I'm stuck" pathway. Its seven flavours became five more specific stuck-states, each with a range of tips matched to how the student feels in the moment of avoidance.</li>
+                <li><strong>Pair Up</strong> became Focus Rooms.</li>
+                <li><strong>Idle</strong> became the pet companion and coins, kept as small encouragement.</li>
+                <li><strong>LockIn</strong> became tasks, subtasks and estimated focus time.</li>
+                <li><strong>TICKET, Intent Mode and Intention Checkpoint</strong> became the check-in that appears when a blocked app opens.</li>
+            </ul>
+        </section>
+
+        <div class="section-break"></div>
+
+        <section>
+            <p class="section-label">Prototype</p>
+            <h2>Meet Cove: Reflection Instead of Restriction</h2>
+            <p>Cove interrupts avoidance at the moment it happens, responds to the situation, and asks for evidence of real engagement before giving rewards. The support has to be firm enough to interrupt impulse and gentle enough that people don't dismiss it.</p>
+
+            <div class="card-grid three">
+                <div class="card">
+                    <h4>Onboarding</h4>
+                    <p>Choose apps to restrict and a time allowance; name a pet companion; messaging and calls stay available</p>
+                    <p class="card-meta"><strong>Shaped by:</strong> The phone is also a work tool; Jennie's persona</p>
+                </div>
+                <div class="card">
+                    <h4>Tasks</h4>
+                    <p>To-do list with due dates, estimated focus time and optional subtasks</p>
+                    <p class="card-meta"><strong>Shaped by:</strong> LockIn; Ethan and Alex</p>
+                </div>
+                <div class="card">
+                    <h4>Focus Rooms</h4>
+                    <p>Work solo, with friends, or with strangers; a 50–100 word summary to finish</p>
+                    <p class="card-meta"><strong>Shaped by:</strong> Pair Up; social presence helps and distracts</p>
+                </div>
+                <div class="card is-mine">
+                    <div class="card-tags"><span class="tag">My idea</span></div>
+                    <h4>Locked-out flow</h4>
+                    <p>Check-ins when a blocked app opens: tips, typed reflection, nudges while scrolling and a hard lock at 0%</p>
+                    <p class="card-meta"><strong>Shaped by:</strong> The Router, TICKET, JITAI, TypeOut</p>
+                </div>
+                <div class="card">
+                    <h4>Pet Playground</h4>
+                    <p>Coins from real work buy cosmetics for a non-punitive companion</p>
+                    <p class="card-meta"><strong>Shaped by:</strong> Idle</p>
+                </div>
+                <div class="card">
+                    <h4>Account</h4>
+                    <p>Side-by-side view of doomscrolling and productive time</p>
+                    <p class="card-meta"><strong>Shaped by:</strong> Personal informatics research</p>
+                </div>
+            </div>
+
+            <p>To work out how features interact and how things change by scenario, I created an overall user flow. It let the team see the product in action and decide how key intersections should behave.</p>
+
+            <figure class="figure" data-explore>
+                <img loading="lazy" src="user_flow_cove.png" alt="Cove user flow: onboarding leads to the home page, which branches into tasks, focus rooms and the blocked-app check-in">
+                <figcaption>How Cove's features connect across scenarios</figcaption>
+            </figure>
+
+            <p>Seven designers' screens first clashed in colour, navigation and button style, so we agreed on a <strong>"cute but disciplined"</strong> look: the pet gives the app personality while the layout stays clear and useful.</p>
+
+            <figure class="figure">
+                <video src="covedemovid.mp4#t=0.5" controls preload="metadata" playsinline aria-label="Walkthrough of the Cove prototype"></video>
+                <figcaption>A walkthrough of the Cove prototype (2:10, captioned)</figcaption>
+            </figure>
+        </section>
+
+        <section>
+            <h2>The Moment Someone Opens a Blocked App</h2>
+            <p>The locked-out flow was my idea, and designing it was my main focus. It covers everything Cove does from the moment a student opens an app they chose to restrict.</p>
+
+            <h3>How the Flow Works</h3>
+            <ol class="process-steps" data-reveal-group>
+                <li class="step">
+                    <span class="step-number" aria-hidden="true">1</span>
+                    <h4>Cove checks in, based on the situation</h4>
+                    <p>If a task is due within 24 hours, Cove names it and offers help getting started. If the student marked their last three sessions in this app as regretted, it asks whether they want to sit this one out. Otherwise it asks <strong>"What's going on right now?"</strong> with three answers: taking a break, stuck with a task, or quit.</p>
+                </li>
+                <li class="step">
+                    <span class="step-number" aria-hidden="true">2</span>
+                    <h4>Stuck? Cove asks what's making the start hard</h4>
+                    <p>The student picks one of five stuck-states (overwhelmed, tired, confused, not interested, or worried about quality) and gets tips for starting small, then a route back to their task list or a study session.</p>
+                </li>
+                <li class="step">
+                    <span class="step-number" aria-hidden="true">3</span>
+                    <h4>Taking a break? Type first</h4>
+                    <p>Before the feed opens, the student writes down a few goals or something they look forward to. This typed self-affirmation, drawn from TypeOut, turns a reflexive reach into a choice.</p>
+                </li>
+                <li class="step">
+                    <span class="step-number" aria-hidden="true">4</span>
+                    <h4>While scrolling, gentle nudges</h4>
+                    <p>At the halfway point, Cove mentions a task still on the to-do list, and again with five minutes left. The pet's energy bar shows how much allowance remains.</p>
+                </li>
+                <li class="step">
+                    <span class="step-number" aria-hidden="true">5</span>
+                    <h4>Afterwards, a rating without judgement</h4>
+                    <p>The student rates the session as needed, regretted or mixed. A regretted session gets "That's ok, not every scroll needs to be productive," and repeated regret shapes the next check-in.</p>
+                </li>
+                <li class="step">
+                    <span class="step-number" aria-hidden="true">6</span>
+                    <h4>At 0%, a hard lock</h4>
+                    <p>When the allowance runs out, restricted apps stay closed until the energy bar refreshes the next day.</p>
+                </li>
+            </ol>
+
+            <figure class="figure" data-explore>
+                <img loading="lazy" src="cove_lockedout_screens.jpg" alt="Every locked-out check-in: the general check-in, task due within 24 hours, repeated regret, the allowance nudges and rating, the hard lock, and the five Tips screens">
+                <figcaption>Each check-in by situation: general, task due within 24 hours, repeated regret, allowance running out, and the Tips screens</figcaption>
+            </figure>
+
+            <h3>Why It Adapts: JITAI</h3>
+            <p>The just-in-time adaptive intervention framework from my research gave the flow its logic. Each of its four parts maps to a piece of Cove:</p>
+
+            <div class="card-grid">
+                <div class="card">
+                    <h4>Decision point</h4>
+                    <p>The moment someone opens a blocked app, when avoidance is actually happening</p>
+                </div>
+                <div class="card">
+                    <h4>Tailoring variables</h4>
+                    <p>Whether a task is due within 24 hours, how the student rated past sessions, and how much allowance is left</p>
+                </div>
+                <div class="card">
+                    <h4>Decision rules</h4>
+                    <p>Which check-in appears, and when the midpoint, five-minute and hard-lock messages fire</p>
+                </div>
+                <div class="card">
+                    <h4>Proximal outcome</h4>
+                    <p>Whether the student goes back to their task, the measure a field study would track</p>
+                </div>
+            </div>
+
+            <h3>Meet Michelle</h3>
+            <p>Michelle, my persona from Define, is 20 and procrastinates selectively on emotionally heavy tasks. Schedules and reminders miss her barrier, and countdowns and "you're falling behind" messaging work against her. When she opens Instagram with an essay due in four days, Cove asks <strong>"What's going on right now?"</strong> She taps <em>I'm stuck</em>, then <em>I'm feeling overwhelmed</em>, and gets a normalising message and three tiny steps, with no due date and no pressure framing.</p>
+
+            <h3>Borrowing From Japanese Railways</h3>
+            <!-- CITATION NEEDED: the 1994 pointing-and-calling experiment (errors fell almost 85%) -->
+            <p>Pointing and calling is a railway safety routine where workers point at something and say aloud what they are confirming. It doesn't stop the action or punish mistakes; it turns autopilot into a conscious choice. A 1994 experiment found errors fell almost 85% when people both pointed and called, though the evidence comes mostly from simple lab tasks.</p>
+            <p>That shaped step 3. Instead of meeting a hard block or a dismissible pop-up, a student with allowance left stops and types before the feed opens, so scrolling becomes something they chose rather than something that happened.</p>
+
+            <h3>Making Prompts Cheap to Process</h3>
+            <p>Interviews warned that repeated, poorly designed prompts get ignored. Applying Nielsen's consistency heuristic, I made each one cheap to process.</p>
+
+            <ul>
+                <li><strong>One template.</strong> The same light-blue card over a dimmed version of the blocked app, with the pet in a fixed position.</li>
+                <li><strong>Semantic colour.</strong> Lighter green is the lower-friction, continue-leaning option; darker green exits the blocked app.</li>
+                <li><strong>One layout for all five stuck-states.</strong> Overwhelmed, tired, confused, worried and not interested share a layout rather than five bespoke screens.</li>
+            </ul>
+
+            <p>The course asked us to go deep on one heuristic, so consistency led. I also checked the flow against others:</p>
+            <ul>
+                <li><strong>User control and freedom.</strong> Every check-in offers a clear way to continue or to leave.</li>
+                <li><strong>Recognition rather than recall.</strong> Students tap a stuck-state instead of describing how they feel.</li>
+                <li><strong>Error prevention.</strong> The midpoint and five-minute nudges warn before the hard lock arrives.</li>
+            </ul>
+        </section>
+
+        <div class="section-break"></div>
+
+        <section>
+            <p class="section-label">Test</p>
+            <h2>Does Reflection Feel Fair, or Like a Chore?</h2>
+            <p>We ran a user-based evaluation on the Figma prototype with four questions in mind:</p>
+
+            <ul>
+                <li>Can users complete each scenario without help?</li>
+                <li>Do they understand how the features connect?</li>
+                <li>Does writing a reflection before a reward feel fair rather than like a chore?</li>
+                <li>Do the pet and gentle nudges motivate users, or annoy them?</li>
+            </ul>
+
+            <p>Eleven participants aged 18–24 took part (nine university students and two final-year high-school students). All were friends of group members, and all said they often use their phone to avoid tasks. Each participant worked through five task scenarios, which I wrote, while we noted hesitations, unexpected routes and misread labels.</p>
+
+            <div class="card-grid">
+                <div class="card">
+                    <h4>1. Onboarding</h4>
+                    <p>Sign up, set restrictions and a time allowance</p>
+                </div>
+                <div class="card">
+                    <h4>2. Tasks</h4>
+                    <p>Break an assignment into manageable steps</p>
+                </div>
+                <div class="card">
+                    <h4>3. Focus Room</h4>
+                    <p>Start a session and choose a private or shared room</p>
+                </div>
+                <div class="card">
+                    <h4>4. Pet Playground</h4>
+                    <p>Spend coins earned after a session</p>
+                </div>
+                <div class="card">
+                    <h4>5. Locked-out Intervention</h4>
+                    <p>Feel the urge to leave mid-session and open a distracting app</p>
+                </div>
+            </div>
+
+            <p>After each scenario participants rated difficulty from 1 (very easy) to 5 (very difficult), and everyone completed the System Usability Scale at the end. We then used affinity mapping to compare sessions and count how many participants raised each issue.</p>
+        </section>
+
+        <section>
+            <h2>What We Found</h2>
+            <p>The average SUS was <strong>84.58</strong> against a benchmark of 68, with individual scores from 70 to 97.5. The detail was more useful than the score.</p>
+
+            <ol class="process-steps" data-reveal-group>
+                <li class="step">
+                    <span class="step-number" aria-hidden="true">1</span>
+                    <h4>Interruptions are understood and valued</h4>
+                    <p>Most grasped the prompts and accepted the tone: "I do feel attacked, but I think that's good"</p>
+                    <p class="step-outcome"><span class="step-outcome-label">Implication</span>Keep the staged, situation-aware approach</p>
+                </li>
+                <li class="step">
+                    <span class="step-number" aria-hidden="true">2</span>
+                    <h4>Shared rooms deliver accountability</h4>
+                    <p>Several rated focus rooms among the most useful features; one would never join a public room</p>
+                    <p class="step-outcome"><span class="step-outcome-label">Implication</span>Keep solo a first-class choice</p>
+                </li>
+                <li class="step">
+                    <span class="step-number" aria-hidden="true">3</span>
+                    <h4>Written reflection is the main friction</h4>
+                    <p>Both written steps, typing goals before scrolling and the summary after a focus session, felt like the long route. At least six would skip, rush or fill them with random text. Some called it good friction, yet admitted they would probably write anything to get past it.</p>
+                    <p class="step-outcome"><span class="step-outcome-label">Implication</span>Make it optional, short, and quick to answer</p>
+                </li>
+                <li class="step">
+                    <span class="step-number" aria-hidden="true">4</span>
+                    <h4>Interruptions can be too easy to ignore, and too frequent</h4>
+                    <p>One dismissed both warnings; two feared repeated prompts would make people delete the app</p>
+                    <p class="step-outcome"><span class="step-outcome-label">Implication</span>Balance firmness against fatigue; vary prompts</p>
+                </li>
+                <li class="step">
+                    <span class="step-number" aria-hidden="true">5</span>
+                    <h4>Reward value is polarised</h4>
+                    <p>Task-linked coins landed; the pet appealed but didn't motivate everyone</p>
+                    <p class="step-outcome"><span class="step-outcome-label">Implication</span>Keep the pet optional; tie rewards to finished work</p>
+                </li>
+                <li class="step">
+                    <span class="step-number" aria-hidden="true">6</span>
+                    <h4>Onboarding didn't explain the model</h4>
+                    <p>The pet read as a profile picture or an AI; coins were missed</p>
+                    <p class="step-outcome"><span class="step-outcome-label">Implication</span>Add a mascot-led tutorial and clearer labels</p>
+                </li>
+                <li class="step">
+                    <span class="step-number" aria-hidden="true">7</span>
+                    <h4>Planning should be optional</h4>
+                    <p>One wanted to start a session immediately; two asked for calendar integration</p>
+                    <p class="step-outcome"><span class="step-outcome-label">Implication</span>Make quick start the default</p>
+                </li>
+            </ol>
+
+            <div class="note">
+                <p>Testing with friends likely inflated ratings, since participants are about 2.5 times more likely to prefer a design they believe is the researcher's (<a class="cite" href="#ref-dell-2012">Dell et al., 2012</a>). Facilitators sometimes prompted participants, and scenarios ran in a fixed order, so we gave observed behaviour more weight than scores.</p>
+            </div>
+
+            <h3>What I Saw in My Own Sessions</h3>
+            <p>I facilitated two sessions: a university student with ADHD (SUS 97.5, locked-out difficulty 3) and a high-school student (SUS 87.5, difficulty 2).</p>
+
+            <ol class="process-steps" data-reveal-group>
+                <li class="step">
+                    <span class="step-number" aria-hidden="true">1</span>
+                    <h4>Written reflection gets skipped</h4>
+                    <p class="step-quote">"I would never look at these reflections"</p>
+                    <p class="step-outcome"><span class="step-outcome-label">Proposed change</span>Replace typing with a 1–10 scale or faces, and keep it optional</p>
+                </li>
+                <li class="step">
+                    <span class="step-number" aria-hidden="true">2</span>
+                    <h4>The pet cue was missed</h4>
+                    <p>One didn't notice the tired pet until told</p>
+                    <p class="step-outcome"><span class="step-outcome-label">Proposed change</span>Make the pet and energy bar larger and persistent</p>
+                </li>
+                <li class="step">
+                    <span class="step-number" aria-hidden="true">3</span>
+                    <h4>The hard lock raises emergency concerns</h4>
+                    <p class="step-quote">"What if my mum texted me... and I couldn't open it?"</p>
+                    <p class="step-outcome"><span class="step-outcome-label">Proposed change</span>Add a clear emergency or messaging path at 0%</p>
+                </li>
+                <li class="step">
+                    <span class="step-number" aria-hidden="true">4</span>
+                    <h4>The tone works, but needs variety</h4>
+                    <p class="step-quote">"I think you need more than these three"</p>
+                    <p class="step-outcome"><span class="step-outcome-label">Proposed change</span>Keep the tone and add more tips</p>
+                </li>
+            </ol>
+
+            <div class="note">
+                <p>These changes are proposals based on small samples and have not been retested.</p>
+            </div>
+        </section>
+
+        <div class="section-break"></div>
+
+        <section>
+            <p class="section-label">Impact</p>
+            <h2>What We Can and Can't Claim</h2>
+            <p>Cove's design maps closely to the research, and early testing supports its interruption approach. But nothing we measured shows that it changes scrolling behaviour.</p>
+
+            <div class="table-wrap stack-mobile">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Problem insight</th>
+                            <th>Cove's response</th>
+                            <th>Evidence so far</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td data-label="Problem insight">01 · Avoidance is emotional, not about difficulty</td>
+                            <td data-label="Cove's response">Stuck-state tips, normalising language, tiny next steps</td>
+                            <td data-label="Evidence so far">Tips and tone well received by several participants</td>
+                        </tr>
+                        <tr>
+                            <td data-label="Problem insight">02 · Self-set limits get overridden</td>
+                            <td data-label="Cove's response">A check-in that adapts to context, ending in a hard lock at 0%</td>
+                            <td data-label="Evidence so far">Understood, but one dismissed both warnings</td>
+                        </tr>
+                        <tr>
+                            <td data-label="Problem insight">03 · Productivity apps get adopted, then abandoned</td>
+                            <td data-label="Cove's response">Quick start, optional subtasks, lightweight pet</td>
+                            <td data-label="Evidence so far">Setup mostly smooth; the pet motivated some and not others</td>
+                        </tr>
+                        <tr>
+                            <td data-label="Problem insight">04 · The phone is also a work tool</td>
+                            <td data-label="Cove's response">Only chosen apps are restricted; messaging and calls stay available</td>
+                            <td data-label="Evidence so far">The hard lock still raised emergency concerns: "What if my mum texted me... and I couldn't open it?"</td>
+                        </tr>
+                        <tr>
+                            <td data-label="Problem insight">05 · Social presence helps and distracts</td>
+                            <td data-label="Cove's response">Solo, friend and public rooms with limited chat</td>
+                            <td data-label="Evidence so far">Valued by several; others preferred to work alone</td>
+                        </tr>
+                        <tr>
+                            <td data-label="Problem insight">06 · Guilt tracks wasted time</td>
+                            <td data-label="Cove's response">Coins for finished tasks, plus a short summary; scroll ratings without judgement</td>
+                            <td data-label="Evidence so far">Coins landed; the summary was skipped or faked by several</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p>The SUS measures perceived usability, not whether people scroll less or start work sooner. Sessions were single and short, and the feature that matters most, repeated interruptions over weeks, is untested.</p>
+
+            <h3>What I'd Do Next</h3>
+            <p>Run a two- to four-week field study, comparing against OS screen-time tools and tracking:</p>
+            <ul>
+                <li>How often an interruption ends with a return to the task</li>
+                <li>Task starts per week</li>
+                <li>How often reflections are completed or bypassed</li>
+                <li>Whether people stop using the app</li>
+            </ul>
+        </section>
+
+        <div class="section-break"></div>
+
+        <section>
+            <p class="section-label">Reflection</p>
+            <h2>What I Learned</h2>
+
+            <div class="card-grid">
+                <div class="card">
+                    <h4>Interviews Changed the Brief</h4>
+                    <p>I started thinking of avoidance as a phone problem and ended up designing for emotional avoidance, which is why Cove leans on reassurance and tiny steps over blocking.</p>
+                </div>
+                <div class="card">
+                    <h4>Research Gives a Team a Spine</h4>
+                    <p>A shared framework (JITAI, TypeOut) turned eight competing ideas into one coherent product.</p>
+                </div>
+                <div class="card">
+                    <h4>Tone Is a Feature</h4>
+                    <p>Concepts with similar functions landed very differently depending on whether they felt supportive or pressuring.</p>
+                </div>
+                <div class="card">
+                    <h4>One Size Doesn't Fit All</h4>
+                    <p>Restriction, social accountability and pet rewards each worked for some students and backfired for others. A future version could let users set how firm Cove is.</p>
+                </div>
+                <div class="card">
+                    <h4>High SUS Isn't Behaviour Change</h4>
+                    <p>Cove scored well on perceived usability, but we haven't shown that it helps people start.</p>
+                </div>
+                <div class="card">
+                    <h4>Seven Designers Need a Shared System Early</h4>
+                    <p>Next time I would agree a style and interaction patterns before wireframing as due to a short time limit the team was a little disorganised in settling on the style of the app.</p>
+                </div>
+            </div>
+        </section>
+        <div class="section-break"></div>
+
+        <section class="references-section">
+            <p class="section-label">References</p>
+            <ol class="references">
+                <li id="ref-becker-1999">Becker, L. D. (1999). <em>Tactile reminder device and method</em> (U.S. Patent No. 5,861,797). U.S. Patent and Trademark Office. <a href="https://patents.google.com/patent/US5861797A" target="_blank" rel="noopener">https://patents.google.com/patent/US5861797A</a></li>
+                <li id="ref-bodalski-2023">Bodalski, E. A., Flory, K., Canu, W. H., Willcutt, E. G., &amp; Hartung, C. M. (2023). ADHD symptoms and procrastination in college students: The roles of emotion dysregulation and self-esteem. <em>Journal of Psychopathology and Behavioral Assessment, 45</em>(1), 48–57. <a href="https://doi.org/10.1007/s10862-022-09996-2" target="_blank" rel="noopener">https://doi.org/10.1007/s10862-022-09996-2</a></li>
+                <li id="ref-dell-2012">Dell, N., Vaidyanathan, V., Medhi, I., Cutrell, E., &amp; Thies, W. (2012). "Yours is better!" Participant response bias in HCI. <em>Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '12)</em>.</li>
+                <li id="ref-fadeyi-2026">Fadeyi, O., Asiyanbola, T., Oni, B., &amp; Adekunle, H. (2026). Exploring the impact of screen time on students' academic performance: Insights from a selected Nigerian university. <em>Scientific African, 32</em>, e03379. <a href="https://doi.org/10.1016/j.sciaf.2026.e03379" target="_blank" rel="noopener">https://doi.org/10.1016/j.sciaf.2026.e03379</a></li>
+                <li id="ref-koch-2021">Koch, E. D., Moukhtarian, T. R., Skirrow, C., Bozhilova, N., Asherson, P., &amp; Ebner-Priemer, U. W. (2021). Using e-diaries to investigate ADHD: State-of-the-art and the promising feature of just-in-time adaptive interventions. <em>Neuroscience &amp; Biobehavioral Reviews</em>. <a href="https://doi.org/10.1016/j.neubiorev.2021.06.002" target="_blank" rel="noopener">https://doi.org/10.1016/j.neubiorev.2021.06.002</a></li>
+                <li id="ref-kreider-2019">Kreider, C. M., Medina, S., &amp; Slamka, M. R. (2019). Strategies for coping with time-related and productivity challenges of young people with learning disabilities and ADHD. <em>Children, 6</em>(2), Article 28. <a href="https://doi.org/10.3390/children6020028" target="_blank" rel="noopener">https://doi.org/10.3390/children6020028</a></li>
+                <li id="ref-lee-2023">Lee, J. G. W., Lee, B., &amp; Choe, E. K. (2023). Decorative, evocative, and uncanny: Reactions on ambient-to-disruptive health notifications via plant-mimicking shape-changing interfaces. <em>Proceedings of the CHI Conference on Human Factors in Computing Systems (CHI '23)</em>. <a href="https://doi.org/10.1145/3544548.3581486" target="_blank" rel="noopener">https://doi.org/10.1145/3544548.3581486</a></li>
+                <li id="ref-nahum-shani-2018">Nahum-Shani, I., Smith, S. N., Spring, B. J., Collins, L. M., Witkiewitz, K., Tewari, A., &amp; Murphy, S. A. (2018). Just-in-time adaptive interventions (JITAIs) in mobile health: Key components and design principles for ongoing health behavior support. <em>Annals of Behavioral Medicine, 52</em>(6), 446–462. <a href="https://doi.org/10.1007/s12160-016-9830-8" target="_blank" rel="noopener">https://doi.org/10.1007/s12160-016-9830-8</a></li>
+                <li id="ref-ramadhani-2026">Ramadhani, E., Setiyosari, P., Indreswari, H., Setiyowati, A. J., &amp; Putri, R. D. (2026). Academic procrastination: A systematic review of causal factors and interventions. <em>Journal of Behavioral and Cognitive Therapy, 36</em>(1), 100552. <a href="https://doi.org/10.1016/j.jbct.2025.100552" target="_blank" rel="noopener">https://doi.org/10.1016/j.jbct.2025.100552</a></li>
+                <li id="ref-ratishvili-2025">Ratishvili, A. (2025). <em>Procrastination effects on grades statistics</em>. EssayPro. <a href="https://essaypro.com/blog/procrastination-effects-on-grades" target="_blank" rel="noopener">https://essaypro.com/blog/procrastination-effects-on-grades</a></li>
+                <li id="ref-rosello-2020">Roselló, B., Berenguer, C., Baixauli, I., et al. (2020). Empirical examination of executive functioning, ADHD associated behaviors, and functional impairments in adults with persistent ADHD, remittent ADHD, and without ADHD. <em>BMC Psychiatry, 20</em>, Article 134. <a href="https://doi.org/10.1186/s12888-020-02542-y" target="_blank" rel="noopener">https://doi.org/10.1186/s12888-020-02542-y</a></li>
+                <li id="ref-sirois-2013">Sirois, F., &amp; Pychyl, T. (2013). Procrastination and the priority of short-term mood regulation: Consequences for future self. <em>Social and Personality Psychology Compass, 7</em>(2), 115–127.</li>
+                <li id="ref-xu-2022">Xu, X., Zou, T., Xiao, H., Li, Y., Wang, R., Yuan, T., Wang, Y., Shi, Y., Mankoff, J., &amp; Dey, A. K. (2022). TypeOut: Leveraging just-in-time self-affirmation for smartphone overuse reduction. <em>Proceedings of the CHI Conference on Human Factors in Computing Systems (CHI '22)</em>.</li>
+            </ol>
+
+        </section>
+
+    </div>
+
+    <a href="CVStudio.html" class="next-case-study" data-reveal>
+        <p class="next-label">Next Case Study</p>
+        <h3 class="next-title">AI CV Studio</h3>
+        <p class="next-description">Balancing AI guidance with creative freedom in portfolio building</p>
+        <span class="next-arrow">→</span>
+    </a>
+
+    
+
+    <footer class="site-footer">
+        <p class="footer-cta">Reach out to me</p>
+        <div class="contact-links">
+            <a href="mailto:rumaysa.fatima09@gmail.com">Email</a>
+            <a href="https://www.linkedin.com/in/rumaysa-fatima/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://www.behance.net/rumaysa_fatima" target="_blank" rel="noopener">Behance</a>
+        </div>
+        <p class="footer-copy">© 2026 Rumaysa Fatima</p>
+    </footer>
+
+    <script src="toc.js" defer></script>
+    <script src="lightbox.js" defer></script>
+    <script src="motion.js" defer></script>
+    <script src="cursor.js" defer></script>
+</body>
+</html>
