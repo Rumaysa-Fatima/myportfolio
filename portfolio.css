@@ -338,6 +338,34 @@ section[id] { scroll-margin-top: 90px; }
 .references li:target { background: var(--accent-tint); color: var(--ink-body); }
 .references em { color: var(--ink-body); }
 .references a { color: var(--accent); word-break: break-all; }
+.references-toggle > summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 10px; width: fit-content; margin: 0 auto; padding: 10px var(--space-20); font-size: 0.85rem; color: var(--ink-muted); border: 1px solid var(--line-subtle); border-radius: 999px; transition: color 0.2s ease, border-color 0.2s ease; }
+.references-toggle > summary::-webkit-details-marker { display: none; }
+.references-toggle > summary::after { content: "+"; color: var(--accent); font-size: 1rem; line-height: 1; transition: transform 0.25s ease; }
+.references-toggle > summary:hover { color: var(--accent); border-color: var(--accent); }
+.references-toggle[open] > summary { margin-bottom: var(--space-25); }
+.references-toggle[open] > summary::after { transform: rotate(45deg); }
+.more-toggle { margin: var(--space-25) 0 var(--space-40); }
+.more-toggle[open] .persona-grid { margin-top: 0; }
+
+/* ---------- Case study hook (opening line above the meta grid) ---------- */
+.case-hook { max-width: 640px; margin: 0 auto var(--space-40); text-align: center; font-size: 1.15rem; line-height: 1.75; color: var(--ink-body); }
+.case-hook strong { color: var(--accent); font-weight: 500; }
+
+/* ---------- Key decisions: Options / What I chose / Why / What testing said ---------- */
+.decision { margin: var(--space-30) 0; padding: var(--space-30); background: var(--surface); border: 1px solid var(--line-subtle); border-radius: var(--radius-lg); }
+.decision-num { margin: 0 0 var(--space-8); font-size: 0.75rem; letter-spacing: 1.5px; text-transform: uppercase; color: var(--accent); }
+.decision h3 { margin-top: 0; }
+.decision dl { display: grid; grid-template-columns: 130px 1fr; gap: var(--space-15) var(--space-25); margin: var(--space-20) 0 0; }
+.decision dt { font-size: 0.75rem; line-height: 1.9; letter-spacing: 1.5px; text-transform: uppercase; color: var(--ink-muted); }
+.decision dd { margin: 0; color: var(--ink-body); }
+.decision dd p { margin: 0 0 var(--space-8); }
+.decision dd p:last-child { margin-bottom: 0; }
+@media (max-width: 700px) {
+  .decision { padding: var(--space-20); }
+  .decision dl { grid-template-columns: 1fr; gap: 4px; }
+  .decision dd { margin-bottom: var(--space-15); }
+}
+.step .tag { margin-left: 8px; vertical-align: middle; }
 
 /* ---------- Click-to-explore image viewer (lightbox.js) ---------- */
 .figure.is-zoomable { position: relative; }
