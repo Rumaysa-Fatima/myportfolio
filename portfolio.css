@@ -320,6 +320,7 @@ section[id] { scroll-margin-top: 90px; }
 .summary-row + .summary-row { padding-top: var(--space-25); border-top: 1px solid var(--line-subtle); }
 .case-summary .summary-label { margin: 0; text-align: left; font-family: var(--font-body); font-weight: 400; font-size: 0.75rem; line-height: 1.6; text-transform: uppercase; letter-spacing: 1.5px; color: var(--accent); }
 .case-summary p { margin: 0; color: var(--ink-body); }
+.case-summary .summary-intro { margin: 0 0 var(--space-15); }
 .case-summary .summary-list { list-style: none; margin: 0; display: flex; flex-direction: column; gap: 8px; }
 .case-summary .summary-list li { position: relative; padding-left: var(--space-25); margin: 0; color: var(--ink-body); line-height: 1.7; }
 .case-summary .summary-list li::before { content: "\2014"; position: absolute; left: 0; color: var(--accent); }
@@ -346,6 +347,15 @@ section[id] { scroll-margin-top: 90px; }
 .references-toggle[open] > summary::after { transform: rotate(45deg); }
 .more-toggle { margin: var(--space-25) 0 var(--space-40); }
 .more-toggle[open] .persona-grid { margin-top: 0; }
+
+/* ---------- Case study header image (wide banner above the title) ---------- */
+/* Full-bleed banner, flush with the top of the page (the floating nav sits over it).
+   Height scales with the screen width, the image is cropped to fit, and the bottom
+   fades into the page background so it eases into the content below. */
+.case-header { position: relative; width: 100vw; height: clamp(240px, 27vw, 440px); margin: calc(-1 * var(--space-40)) 0 0; overflow: hidden; }
+.case-header img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; }
+.case-header::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 45%, var(--bg) 92%); }
+.case-header + .back-button-container { margin-top: var(--space-50); }
 
 /* ---------- Case study hook (opening line above the meta grid) ---------- */
 .case-hook { max-width: 640px; margin: 0 auto var(--space-40); text-align: center; font-size: 1.15rem; line-height: 1.75; color: var(--ink-body); }
